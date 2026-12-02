@@ -32,3 +32,23 @@ export const Story3: React.FC = () => (
     <Caixa to={5} y={1290} amarela="amanhã eu conto tudo ☀️" />
   </>
 );
+
+// Vídeo completo (spoiler para postar com música): textos do cartão do produto, sem promessa além da embalagem.
+const T: React.FC<{ from: number; to: number; amarela: string; branca?: string }> = ({ from, to, amarela, branca }) => (
+  <Scene from={from} to={to} bare>
+    <CaixasGancho from={from + 0.05} to={to} amarela={amarela} branca={branca} y={1390} />
+  </Scene>
+);
+
+export const GlowCompleto: React.FC = () => (
+  <>
+    <Publicidade y={230} />
+    <T from={0} to={5.5} amarela="SPOILER 👀" branca="chegou uma coisa pro verão…" />
+    <T from={5.5} to={11.5} amarela="O verão está chamando ☀️" />
+    <T from={11.5} to={17.5} amarela="Lançamento Always Fit" branca="Brilho Glow ✨" />
+    <T from={17.5} to={22} amarela="Iluminador corporal" branca="com efeito bronzeado" />
+    <T from={22} to={28} amarela="Textura leve e hidratante" branca="fácil de espalhar" />
+    <T from={28} to={34} amarela="Óleo de amêndoas doces + vitamina E" branca="e partículas minerais iluminadoras" />
+    <T from={34} to={40.1} amarela="Não substitui o protetor solar 🧴" branca="vídeo completo em breve 👀" />
+  </>
+);
