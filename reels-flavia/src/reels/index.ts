@@ -7,7 +7,7 @@ import { Flavia04Scenes } from "./flavia-04/Scenes";
 import { Flavia05Scenes } from "./flavia-05/Scenes";
 import { Flavia06Scenes } from "./flavia-06/Scenes";
 import { Flavia07Scenes } from "./flavia-07/Scenes";
-import { GlowCompleto, GlowEnxuto, GlowEstudio, GlowStory, GlowVerao, Story1, Story2, Story3 } from "./flavia-08/Stories";
+import { GlowCompleto, GlowEnxuto, GlowEstudio, GlowStory, GlowVerao, GlowVerao2, Story1, Story2, Story3 } from "./flavia-08/Stories";
 
 // Cada Reel novo entra aqui. Exemplo de Reel real em references/exemplo-reel.md da skill.
 export const reels: ReelDef[] = [
@@ -82,4 +82,5 @@ export const reels: ReelDef[] = [
   { id: "flavia-08-estudio", layout: "cheia", Scenes: GlowEstudio, semAudio: true, semLegenda: true },
   { id: "flavia-08-enxuto", layout: "cheia", Scenes: GlowEnxuto, semAudio: true, semLegenda: true },
   { id: "flavia-08-verao", layout: "cheia", Scenes: GlowVerao, semAudio: true, semLegenda: true },
+  { id: "flavia-08-verao2", layout: "cheia", Scenes: GlowVerao2, semAudio: true, semLegenda: true },
 ];

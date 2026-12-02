@@ -102,3 +102,13 @@ export const GlowVerao: React.FC = () => (
     <T from={16.9} to={19.1} amarela="em breve 👀" y={440} />
   </>
 );
+
+// Mesma estrutura do GlowVerao, mas com o unboxing da varanda no lugar do estúdio.
+export const GlowVerao2: React.FC = () => (
+  <>
+    <Publicidade y={230} />
+    <T from={0.05} to={5.2} amarela="meu verão ☀️" />
+    <T from={5.2} to={12.7} amarela="spoiler do meu glow de verão ✨" />
+    <T from={17.7} to={19.9} amarela="em breve 👀" y={440} />
+  </>
+);
