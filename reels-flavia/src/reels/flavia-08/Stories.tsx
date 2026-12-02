@@ -92,3 +92,13 @@ export const GlowEnxuto: React.FC = () => (
     <T from={0} to={4.6} amarela="spoiler do meu glow de verão ☀️" y={440} />
   </>
 );
+
+// Spoiler com fotos de verão (corrida na orla, praia) + estúdio (frasco, braço, colo, sorriso) + foto com o produto.
+export const GlowVerao: React.FC = () => (
+  <>
+    <Publicidade y={230} />
+    <T from={0.05} to={5.2} amarela="meu verão ☀️" />
+    <T from={5.2} to={9.5} amarela="spoiler do meu glow de verão ✨" y={440} />
+    <T from={16.9} to={19.1} amarela="em breve 👀" y={440} />
+  </>
+);
