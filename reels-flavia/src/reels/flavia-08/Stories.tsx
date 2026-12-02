@@ -49,7 +49,7 @@ export const GlowCompleto: React.FC = () => (
     <T from={17.5} to={22} amarela="Iluminador corporal" branca="com efeito bronzeado" />
     <T from={22} to={28} amarela="Textura leve e hidratante" branca="fácil de espalhar" />
     <T from={28} to={34} amarela="Óleo de amêndoas doces + vitamina E" branca="e partículas minerais iluminadoras" />
-    <T from={34} to={40.1} amarela="Não substitui o protetor solar 🧴" branca="vídeo completo em breve 👀" />
+    <T from={34} to={40.1} amarela="vídeo completo em breve 👀" />
   </>
 );
 
@@ -61,6 +61,6 @@ export const GlowStory: React.FC = () => (
     <T from={4} to={7.5} amarela="Lançamento Always Fit" branca="Brilho Glow ✨" />
     <T from={7.5} to={12.5} amarela="olha esse brilho ✨" branca="iluminador corporal com efeito bronzeado" />
     <T from={12.5} to={15.1} amarela="glow de verão ☀️" y={440} />
-    <T from={15.1} to={17.7} amarela="Não substitui o protetor solar 🧴" branca="vídeo completo em breve 👀" y={440} />
+    <T from={15.1} to={17.7} amarela="vídeo completo em breve 👀" y={440} />
   </>
 );
