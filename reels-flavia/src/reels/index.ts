@@ -7,6 +7,7 @@ import { Flavia04Scenes } from "./flavia-04/Scenes";
 import { Flavia05Scenes } from "./flavia-05/Scenes";
 import { Flavia06Scenes } from "./flavia-06/Scenes";
 import { Flavia07Scenes } from "./flavia-07/Scenes";
+import { Story1, Story2, Story3 } from "./flavia-08/Stories";
 
 // Cada Reel novo entra aqui. Exemplo de Reel real em references/exemplo-reel.md da skill.
 export const reels: ReelDef[] = [
@@ -72,4 +73,8 @@ export const reels: ReelDef[] = [
   // POV do Khan: com a voz dela (e legenda) e sem voz (pra música do Instagram)
   { id: "flavia-07", layout: "cheia", Scenes: Flavia07Scenes, tag: "@flaviavcohen", velocidade: 1.1, legendaTop: 1400 },
   { id: "flavia-07-musica", media: "flavia-07", layout: "cheia", Scenes: Flavia07Scenes, velocidade: 1.1, semLegenda: true, semAudio: true },
+  // Spoiler Brilho Glow (Stories, publi Always Fit)
+  { id: "flavia-08-s1", layout: "cheia", Scenes: Story1, semAudio: true, semLegenda: true },
+  { id: "flavia-08-s2", layout: "cheia", Scenes: Story2, semAudio: true, semLegenda: true },
+  { id: "flavia-08-s3", layout: "cheia", Scenes: Story3, semAudio: true, semLegenda: true },
 ];

@@ -28,7 +28,8 @@ const video = path.join(pub, "video.mp4");
 const transfer = execFileSync("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=color_transfer", "-of", "csv=p=0", input])
   .toString()
   .trim();
-const hdr = ["arib-std-b67", "smpte2084"].includes(transfer);
+// O ffprobe pode devolver "arib-std-b67," (com vírgula) quando o vídeo tem rotação: compara campo a campo.
+const hdr = transfer.split(/[,\s]+/).some((t) => ["arib-std-b67", "smpte2084"].includes(t));
 const toSdr =
   "zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:param=0.3,zscale=t=bt709:m=bt709:r=tv,format=yuv420p," +
   "eq=saturation=0.86:contrast=1.07:gamma=0.97,colorbalance=gm=0.025:gh=0.015,";

@@ -1,12 +1,18 @@
 import React from "react";
+import { useStageArea } from "../layout/area";
+import { CHEIA_TOP } from "../layout/Stage";
 import { font } from "../theme";
 
 /** Marcação de publicidade (CONAR), pequena e discreta. */
-export const Publicidade: React.FC = () => (
+/** `y`: distância do topo da tela (nos Stories, abaixo da barra do perfil: ~230). */
+export const Publicidade: React.FC<{ y?: number }> = ({ y = 70 }) => {
+  const area = useStageArea();
+  const top = y - (area.variant === "cheia" ? CHEIA_TOP : 0);
+  return (
   <div
     style={{
       position: "absolute",
-      top: 70,
+      top,
       right: 50,
       fontFamily: font.body,
       fontWeight: 600,
@@ -21,3 +27,4 @@ export const Publicidade: React.FC = () => (
     Publicidade
   </div>
 );
+};
