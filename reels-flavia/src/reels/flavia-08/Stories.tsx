@@ -84,3 +84,11 @@ export const GlowEstudio: React.FC = () => (
     <T from={29.5} to={32.1} amarela="vídeo completo em breve 👀" y={440} />
   </>
 );
+
+// Versão enxuta (estúdio): cortes rápidos, uma frase só. Frasco · braço · colo · cabelo/sorriso · foto.
+export const GlowEnxuto: React.FC = () => (
+  <>
+    <Publicidade y={230} />
+    <T from={0} to={4.6} amarela="spoiler do meu glow de verão ☀️" y={440} />
+  </>
+);
