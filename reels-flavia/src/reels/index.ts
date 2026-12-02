@@ -6,6 +6,7 @@ import { Flavia03Scenes } from "./flavia-03/Scenes";
 import { Flavia04Scenes } from "./flavia-04/Scenes";
 import { Flavia05Scenes } from "./flavia-05/Scenes";
 import { Flavia06Scenes } from "./flavia-06/Scenes";
+import { Flavia07Scenes } from "./flavia-07/Scenes";
 
 // Cada Reel novo entra aqui. Exemplo de Reel real em references/exemplo-reel.md da skill.
 export const reels: ReelDef[] = [
@@ -68,4 +69,7 @@ export const reels: ReelDef[] = [
     velocidade: 1.1,
     faceSegments: [{ from: 0, position: "50% 44%" }], // sentada no sofá, plano aberto
   },
+  // POV do Khan: com a voz dela (e legenda) e sem voz (pra música do Instagram)
+  { id: "flavia-07", layout: "cheia", Scenes: Flavia07Scenes, tag: "@flaviavcohen", velocidade: 1.1 },
+  { id: "flavia-07-musica", media: "flavia-07", layout: "cheia", Scenes: Flavia07Scenes, velocidade: 1.1, semLegenda: true, semAudio: true },
 ];

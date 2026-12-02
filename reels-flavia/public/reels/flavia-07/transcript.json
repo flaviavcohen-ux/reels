@@ -1,501 +1,246 @@
 {
- "duration": 54.0,
+ "duration": 21.312,
  "language": "pt",
  "words": [
   {
-   "word": "Ó,",
-   "start": 0.0,
-   "end": 0.32
-  },
-  {
-   "word": "pove,",
-   "start": 0.74,
-   "end": 1.16
+   "word": "POV,",
+   "start": 0.14,
+   "end": 0.56
   },
   {
    "word": "eu",
-   "start": 1.36,
-   "end": 1.52
+   "start": 0.76,
+   "end": 0.92
   },
   {
    "word": "não",
-   "start": 1.52,
-   "end": 1.68
+   "start": 0.92,
+   "end": 1.08
   },
   {
    "word": "queria",
-   "start": 1.68,
-   "end": 1.94
+   "start": 1.08,
+   "end": 1.34
   },
   {
    "word": "o",
-   "start": 1.94,
-   "end": 2.04
+   "start": 1.34,
+   "end": 1.44
   },
   {
    "word": "cachorro,",
-   "start": 2.04,
-   "end": 2.68
-  },
-  {
-   "word": "aí",
-   "start": 2.92,
-   "end": 3.1
-  },
-  {
-   "word": "sei",
-   "start": 3.1,
-   "end": 3.28
-  },
-  {
-   "word": "lá",
-   "start": 3.28,
-   "end": 3.4
-  },
-  {
-   "word": "como",
-   "start": 3.4,
-   "end": 3.6
-  },
-  {
-   "word": "é",
-   "start": 3.6,
-   "end": 3.66
-  },
-  {
-   "word": "que",
-   "start": 3.66,
-   "end": 3.74
-  },
-  {
-   "word": "funciona,",
-   "start": 3.74,
-   "end": 4.18
-  },
-  {
-   "word": "pove,",
-   "start": 4.32,
-   "end": 4.76
-  },
-  {
-   "word": "né?",
-   "start": 4.9,
-   "end": 4.98
+   "start": 1.44,
+   "end": 2.08
   },
   {
    "word": "Ninguém",
-   "start": 5.68,
-   "end": 6.08
+   "start": 2.53,
+   "end": 2.93
   },
   {
    "word": "tem",
-   "start": 6.08,
-   "end": 6.24
+   "start": 2.93,
+   "end": 3.09
   },
   {
    "word": "paciência",
-   "start": 6.24,
-   "end": 6.7
+   "start": 3.09,
+   "end": 3.55
   },
   {
    "word": "pra",
-   "start": 6.7,
-   "end": 6.88
+   "start": 3.55,
+   "end": 3.73
   },
   {
    "word": "ele,",
-   "start": 6.88,
-   "end": 7.08
+   "start": 3.73,
+   "end": 3.93
   },
   {
    "word": "só",
-   "start": 7.2,
-   "end": 7.36
+   "start": 4.05,
+   "end": 4.21
   },
   {
    "word": "eu.",
-   "start": 7.36,
-   "end": 7.78
+   "start": 4.21,
+   "end": 4.63
   },
   {
    "word": "Só",
-   "start": 9.7,
-   "end": 10.1
+   "start": 4.85,
+   "end": 5.25
   },
   {
    "word": "a",
-   "start": 10.1,
-   "end": 10.26
+   "start": 5.25,
+   "end": 5.41
   },
   {
    "word": "gente",
-   "start": 10.26,
-   "end": 10.42
+   "start": 5.41,
+   "end": 5.57
   },
   {
    "word": "se",
-   "start": 10.42,
-   "end": 10.62
+   "start": 5.57,
+   "end": 5.77
   },
   {
    "word": "entende,",
-   "start": 10.62,
-   "end": 11.14
+   "start": 5.77,
+   "end": 6.29
   },
   {
    "word": "né,",
-   "start": 11.72,
-   "end": 11.88
+   "start": 6.87,
+   "end": 7.03
   },
   {
    "word": "meu",
-   "start": 12.02,
-   "end": 12.16
+   "start": 7.17,
+   "end": 7.31
   },
   {
-   "word": "Taizinho?",
-   "start": 12.16,
-   "end": 12.86
-  },
-  {
-   "word": "Taiz",
-   "start": 13.28,
-   "end": 13.52
-  },
-  {
-   "word": "mania,",
-   "start": 13.52,
-   "end": 14.18
-  },
-  {
-   "word": "ele",
-   "start": 14.76,
-   "end": 14.92
-  },
-  {
-   "word": "é",
-   "start": 14.92,
-   "end": 15.02
-  },
-  {
-   "word": "o",
-   "start": 15.02,
-   "end": 15.06
-  },
-  {
-   "word": "Taiz",
-   "start": 15.06,
-   "end": 15.24
-  },
-  {
-   "word": "mania,",
-   "start": 15.24,
-   "end": 15.52
+   "word": "Khanzinho?",
+   "start": 7.31,
+   "end": 8.01
   },
   {
    "word": "quando",
-   "start": 15.6,
-   "end": 15.74
+   "start": 8.05,
+   "end": 8.19
   },
   {
    "word": "ele",
-   "start": 15.74,
-   "end": 15.88
+   "start": 8.19,
+   "end": 8.33
   },
   {
    "word": "tá",
-   "start": 15.88,
-   "end": 16.04
+   "start": 8.33,
+   "end": 8.49
   },
   {
    "word": "assim,",
-   "start": 16.04,
-   "end": 16.48
+   "start": 8.49,
+   "end": 8.93
   },
   {
    "word": "assim",
-   "start": 16.82,
-   "end": 17.36
+   "start": 9.27,
+   "end": 9.81
   },
   {
    "word": "é",
-   "start": 17.36,
-   "end": 17.62
+   "start": 9.81,
+   "end": 10.07
   },
   {
    "word": "uma",
-   "start": 17.62,
-   "end": 17.76
+   "start": 10.07,
+   "end": 10.21
   },
   {
    "word": "benção,",
-   "start": 17.76,
-   "end": 18.32
-  },
-  {
-   "word": "assim",
-   "start": 18.82,
-   "end": 19.54
-  },
-  {
-   "word": "é",
-   "start": 19.54,
-   "end": 19.86
-  },
-  {
-   "word": "um",
-   "start": 19.86,
-   "end": 19.96
-  },
-  {
-   "word": "momento",
-   "start": 19.96,
-   "end": 20.44
-  },
-  {
-   "word": "raro,",
-   "start": 20.44,
-   "end": 21.28
-  },
-  {
-   "word": "de",
-   "start": 21.48,
-   "end": 21.56
-  },
-  {
-   "word": "carinho,",
-   "start": 21.56,
-   "end": 22.34
-  },
-  {
-   "word": "de",
-   "start": 22.5,
-   "end": 22.58
-  },
-  {
-   "word": "chamego,",
-   "start": 22.58,
-   "end": 23.32
-  },
-  {
-   "word": "é",
-   "start": 23.44,
-   "end": 23.52
-  },
-  {
-   "word": "raro.",
-   "start": 23.52,
-   "end": 24.22
-  },
-  {
-   "word": "Daqui",
-   "start": 24.22,
-   "end": 25.12
-  },
-  {
-   "word": "a",
-   "start": 25.12,
-   "end": 25.24
-  },
-  {
-   "word": "pouco",
-   "start": 25.24,
-   "end": 25.4
-  },
-  {
-   "word": "ele",
-   "start": 25.4,
-   "end": 25.6
-  },
-  {
-   "word": "acorda,",
-   "start": 25.6,
-   "end": 26.24
-  },
-  {
-   "word": "meu",
-   "start": 26.28,
-   "end": 26.56
-  },
-  {
-   "word": "amor,",
-   "start": 26.56,
-   "end": 27.38
-  },
-  {
-   "word": "se",
-   "start": 27.96,
-   "end": 28.52
-  },
-  {
-   "word": "vira",
-   "start": 28.52,
-   "end": 28.92
-  },
-  {
-   "word": "nos",
-   "start": 28.92,
-   "end": 29.14
-  },
-  {
-   "word": "30,",
-   "start": 29.14,
-   "end": 29.46
-  },
-  {
-   "word": "se",
-   "start": 30.2,
-   "end": 30.96
-  },
-  {
-   "word": "vira",
-   "start": 30.96,
-   "end": 31.52
-  },
-  {
-   "word": "nos",
-   "start": 31.52,
-   "end": 31.8
-  },
-  {
-   "word": "30,",
-   "start": 31.8,
-   "end": 32.56
-  },
-  {
-   "word": "meu",
-   "start": 32.96,
-   "end": 33.08
-  },
-  {
-   "word": "amor,",
-   "start": 33.08,
-   "end": 33.36
+   "start": 10.21,
+   "end": 10.77
   },
   {
    "word": "ó,",
-   "start": 33.52,
-   "end": 33.58
+   "start": 10.87,
+   "end": 10.93
   },
   {
    "word": "tá",
-   "start": 33.58,
-   "end": 33.64
+   "start": 10.93,
+   "end": 10.99
   },
   {
    "word": "nascendo",
-   "start": 33.64,
-   "end": 34.08
+   "start": 10.99,
+   "end": 11.43
   },
   {
    "word": "os",
-   "start": 34.08,
-   "end": 34.26
+   "start": 11.43,
+   "end": 11.61
   },
   {
    "word": "dentinhos",
-   "start": 34.26,
-   "end": 34.72
+   "start": 11.61,
+   "end": 12.07
   },
   {
    "word": "ainda,",
-   "start": 34.72,
-   "end": 35.16
+   "start": 12.07,
+   "end": 12.51
   },
   {
    "word": "mamãe,",
-   "start": 35.16,
-   "end": 35.76
+   "start": 12.51,
+   "end": 13.11
   },
   {
    "word": "tá?",
-   "start": 35.88,
-   "end": 35.98
-  },
-  {
-   "word": "Ó,",
-   "start": 37.28,
-   "end": 37.72
-  },
-  {
-   "word": "bebê,",
-   "start": 37.9,
-   "end": 38.34
-  },
-  {
-   "word": "assim",
-   "start": 38.56,
-   "end": 39.1
-  },
-  {
-   "word": "ele",
-   "start": 39.1,
-   "end": 39.4
-  },
-  {
-   "word": "tão,",
-   "start": 39.4,
-   "end": 39.78
+   "start": 13.23,
+   "end": 13.33
   },
   {
    "word": "parece",
-   "start": 39.98,
-   "end": 40.18
+   "start": 13.43,
+   "end": 13.63
   },
   {
    "word": "tão",
-   "start": 40.18,
-   "end": 41.14
+   "start": 13.63,
+   "end": 14.59
   },
   {
    "word": "dengoso,",
-   "start": 41.14,
-   "end": 42.26
+   "start": 14.59,
+   "end": 15.71
   },
   {
    "word": "tão",
-   "start": 43.24,
-   "end": 43.66
+   "start": 16.69,
+   "end": 17.11
   },
   {
    "word": "carinhoso,",
-   "start": 43.66,
-   "end": 44.94
+   "start": 17.11,
+   "end": 18.39
   },
   {
    "word": "ninguém",
-   "start": 45.08,
-   "end": 45.32
+   "start": 18.53,
+   "end": 18.77
   },
   {
    "word": "viu",
-   "start": 45.32,
-   "end": 45.86
+   "start": 18.77,
+   "end": 19.31
   },
   {
    "word": "ele",
-   "start": 45.86,
-   "end": 46.04
+   "start": 19.31,
+   "end": 19.49
   },
   {
    "word": "acordadão,",
-   "start": 46.04,
-   "end": 47.0
+   "start": 19.49,
+   "end": 20.45
   },
   {
    "word": "né,",
-   "start": 47.04,
-   "end": 47.16
+   "start": 20.49,
+   "end": 20.61
   },
   {
    "word": "mamãe?",
-   "start": 47.26,
-   "end": 47.74
-  },
-  {
-   "word": "Hein?",
-   "start": 48.14,
-   "end": 48.42
+   "start": 20.71,
+   "end": 21.19
   }
  ]
 }

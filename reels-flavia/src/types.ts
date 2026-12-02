@@ -25,6 +25,10 @@ export type ReelDef = {
   layout?: "dividida" | "cheia" | "moldura";
   /** Paleta do fundo das animações: "rose" (padrão) ou "nude". */
   paleta?: "rose" | "nude";
+  /** Sem a legenda palavra por palavra (ex.: versão para pôr música no Instagram). */
+  semLegenda?: boolean;
+  /** Sem o áudio da gravação (a música entra no Instagram). */
+  semAudio?: boolean;
   /** Só para teste: transcrição embutida e sem gravação. */
   demo?: { transcript: Transcript };
 };

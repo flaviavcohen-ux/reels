@@ -3,7 +3,7 @@ import { AbsoluteFill, OffthreadVideo, staticFile, useCurrentFrame, useVideoConf
 import { color, font, HEIGHT, ritmo, STAGE_HEIGHT } from "../theme";
 import type { LayoutVariant } from "./area";
 
-type Props = { src?: string; position?: string; segments?: { from: number; position: string }[]; variant?: LayoutVariant };
+type Props = { src?: string; position?: string; segments?: { from: number; position: string }[]; variant?: LayoutVariant; muted?: boolean };
 
 /** Topo da janela do vídeo no layout "moldura". */
 export const MOLDURA_TOP = 990;
@@ -24,13 +24,13 @@ const box = (variant: LayoutVariant): React.CSSProperties => {
 };
 
 /** A gravação (com o áudio): metade de baixo, tela cheia ou numa janela, conforme o layout. */
-export const Face: React.FC<Props> = ({ src, position = "50% 30%", segments = [], variant = "dividida" }) => {
+export const Face: React.FC<Props> = ({ src, position = "50% 30%", segments = [], variant = "dividida", muted = false }) => {
   const t = (useCurrentFrame() / useVideoConfig().fps) * ritmo.velocidade;
   const current = variant === "cheia" ? "50% 50%" : [...segments].reverse().find((s) => t >= s.from)?.position ?? position;
   return (
     <AbsoluteFill style={{ ...box(variant), overflow: "hidden", background: color.ink }}>
       {src ? (
-        <OffthreadVideo src={staticFile(src)} playbackRate={ritmo.velocidade} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: current }} />
+        <OffthreadVideo src={staticFile(src)} muted={muted} playbackRate={ritmo.velocidade} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: current }} />
       ) : (
         <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", background: `linear-gradient(${color.evergreenDeep}, ${color.brass})` }}>
           <div style={{ fontFamily: font.body, fontWeight: 700, fontSize: 40, letterSpacing: 6, color: color.textDim }}>
