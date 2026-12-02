@@ -65,3 +65,20 @@ export const GlowStory: React.FC = () => (
     <T from={17.4} to={20.0} amarela="vídeo completo em breve 👀" y={440} />
   </>
 );
+
+// Vídeo só com o material do estúdio (IMG_7621 desespelhado + 2 fotos). Sem áudio, para música.
+// Cortes: caixa 0–7 · frasco 7–12,7 · braços 12,7–16,7 · colo 16,7–19,7 · pescoço 19,7–22,7 · final 22,7–26,9 · fotos 26,9–32,1
+export const GlowEstudio: React.FC = () => (
+  <>
+    <Publicidade y={230} />
+    <T from={0} to={3.5} amarela="Recebidos de verão ☀️" />
+    <T from={3.5} to={7} amarela="Lançamento Always Fit" branca="Brilho Glow ✨" />
+    <T from={7} to={12.7} amarela="Iluminador corporal" branca="com efeito bronzeado" y={440} />
+    <T from={12.7} to={16.7} amarela="Textura leve e hidratante" branca="fácil de espalhar" />
+    <T from={16.7} to={19.7} amarela="Óleo de amêndoas doces" branca="+ vitamina E" />
+    <T from={19.7} to={22.7} amarela="+ partículas minerais iluminadoras ✨" />
+    <T from={22.7} to={26.9} amarela="Sua pele no clima do glow 🌞" />
+    <T from={26.9} to={29.5} amarela="glow de verão ☀️" y={440} />
+    <T from={29.5} to={32.1} amarela="vídeo completo em breve 👀" y={440} />
+  </>
+);
