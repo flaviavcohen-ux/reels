@@ -56,13 +56,15 @@ export const GlowCompleto: React.FC = () => (
 // Story único: caixa → cartão → brilho no braço → 2 fotos dela com o produto (desespelhadas).
 export const GlowStory: React.FC = () => (
   <>
+    {/* Varanda (clima de verão) → estúdio (luz melhor no brilho da pele) → fotos */}
     <Publicidade y={230} />
     <T from={0} to={4} amarela="SPOILER 👀" branca="chegou uma coisa pro verão…" />
     <T from={4} to={7.5} amarela="Lançamento Always Fit" branca="Brilho Glow ✨" />
     <T from={7.5} to={9.8} amarela="Brilho Glow ✨" branca="iluminador corporal" y={440} />
-    <T from={9.8} to={14.8} amarela="olha esse brilho ✨" branca="com efeito bronzeado" />
-    <T from={14.8} to={17.4} amarela="glow de verão ☀️" y={440} />
-    <T from={17.4} to={20.0} amarela="vídeo completo em breve 👀" y={440} />
+    <T from={9.8} to={13.8} amarela="olha esse brilho ✨" branca="com efeito bronzeado" />
+    <T from={13.8} to={16.8} amarela="Textura leve e hidratante" />
+    <T from={16.8} to={19.4} amarela="glow de verão ☀️" y={440} />
+    <T from={19.4} to={22.0} amarela="vídeo completo em breve 👀" y={440} />
   </>
 );
 
