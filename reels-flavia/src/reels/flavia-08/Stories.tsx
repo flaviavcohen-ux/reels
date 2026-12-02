@@ -59,8 +59,9 @@ export const GlowStory: React.FC = () => (
     <Publicidade y={230} />
     <T from={0} to={4} amarela="SPOILER 👀" branca="chegou uma coisa pro verão…" />
     <T from={4} to={7.5} amarela="Lançamento Always Fit" branca="Brilho Glow ✨" />
-    <T from={7.5} to={12.5} amarela="olha esse brilho ✨" branca="iluminador corporal com efeito bronzeado" />
-    <T from={12.5} to={15.1} amarela="glow de verão ☀️" y={440} />
-    <T from={15.1} to={17.7} amarela="vídeo completo em breve 👀" y={440} />
+    <T from={7.5} to={9.8} amarela="Brilho Glow ✨" branca="iluminador corporal" y={440} />
+    <T from={9.8} to={14.8} amarela="olha esse brilho ✨" branca="com efeito bronzeado" />
+    <T from={14.8} to={17.4} amarela="glow de verão ☀️" y={440} />
+    <T from={17.4} to={20.0} amarela="vídeo completo em breve 👀" y={440} />
   </>
 );
