@@ -25,6 +25,8 @@ export type ReelDef = {
   layout?: "dividida" | "cheia" | "moldura";
   /** Paleta do fundo das animações: "rose" (padrão) ou "nude". */
   paleta?: "rose" | "nude";
+  /** Posição vertical da legenda palavra por palavra (px do topo), quando a padrão cobre algo importante. */
+  legendaTop?: number;
   /** Sem a legenda palavra por palavra (ex.: versão para pôr música no Instagram). */
   semLegenda?: boolean;
   /** Sem o áudio da gravação (a música entra no Instagram). */

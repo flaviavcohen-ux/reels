@@ -70,6 +70,6 @@ export const reels: ReelDef[] = [
     faceSegments: [{ from: 0, position: "50% 44%" }], // sentada no sofá, plano aberto
   },
   // POV do Khan: com a voz dela (e legenda) e sem voz (pra música do Instagram)
-  { id: "flavia-07", layout: "cheia", Scenes: Flavia07Scenes, tag: "@flaviavcohen", velocidade: 1.1 },
+  { id: "flavia-07", layout: "cheia", Scenes: Flavia07Scenes, tag: "@flaviavcohen", velocidade: 1.1, legendaTop: 1400 },
   { id: "flavia-07-musica", media: "flavia-07", layout: "cheia", Scenes: Flavia07Scenes, velocidade: 1.1, semLegenda: true, semAudio: true },
 ];

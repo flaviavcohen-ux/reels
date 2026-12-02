@@ -6,7 +6,7 @@ import { Scene } from "../../kit";
 
 const Caixa: React.FC<{ from: number; to: number; amarela: string; branca?: string }> = ({ from, to, amarela, branca }) => (
   <Scene from={from} to={to} bare>
-    <CaixasGancho from={from + 0.02} to={to} amarela={amarela} branca={branca} y={380} />
+    <CaixasGancho from={from + 0.02} to={to} amarela={amarela} branca={branca} y={1220} />
   </Scene>
 );
 
