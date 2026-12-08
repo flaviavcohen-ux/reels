@@ -9,6 +9,7 @@ import { Flavia06Scenes } from "./flavia-06/Scenes";
 import { Flavia07Scenes } from "./flavia-07/Scenes";
 import { Flavia09Scenes } from "./flavia-09/Scenes";
 import { Flavia10Scenes } from "./flavia-10/Scenes";
+import { Flavia11Scenes } from "./flavia-11/Scenes";
 import { GlowCompleto, GlowEnxuto, GlowEstudio, GlowStory, GlowVerao, GlowVerao2, Story1, Story2, Story3 } from "./flavia-08/Stories";
 
 // Cada Reel novo entra aqui. Exemplo de Reel real em references/exemplo-reel.md da skill.
@@ -89,4 +90,6 @@ export const reels: ReelDef[] = [
   { id: "flavia-09", layout: "cheia", Scenes: Flavia09Scenes, velocidade: 1.1 },
   // Brilho Glow v2: começo só com a voz dela sobre praia/treino/fotos, depois o produto
   { id: "flavia-10", layout: "cheia", Scenes: Flavia10Scenes, velocidade: 1.1, legendaOculta: [[28.95, 31.55]] },
+  // Brilho Glow – versão final (roteiro novo com os 3 áudios gravados em 08/12)
+  { id: "flavia-11", layout: "cheia", Scenes: Flavia11Scenes, velocidade: 1.1, legendaOculta: [[40.85, 43.5]] },
 ];
