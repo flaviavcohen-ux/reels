@@ -88,5 +88,5 @@ export const reels: ReelDef[] = [
   // Brilho Glow (Always Fit) – vídeo completo com o material bruto do Rodrigo (02/12)
   { id: "flavia-09", layout: "cheia", Scenes: Flavia09Scenes, velocidade: 1.1 },
   // Brilho Glow v2: começo só com a voz dela sobre praia/treino/fotos, depois o produto
-  { id: "flavia-10", layout: "cheia", Scenes: Flavia10Scenes, velocidade: 1.1 },
+  { id: "flavia-10", layout: "cheia", Scenes: Flavia10Scenes, velocidade: 1.1, legendaOculta: [[28.95, 31.55]] },
 ];

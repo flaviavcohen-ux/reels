@@ -541,3 +541,15 @@ export const ImagemCard: React.FC<{ at: number; src: string; width?: number; eti
     </div>
   </Appear>
 );
+
+/** Foto ocupando a tela inteira (com zoom lento), por cima do vídeo. Use dentro de uma <Scene bare>. */
+export const FotoTelaCheia: React.FC<{ src: string; from: number; to: number }> = ({ src, from, to }) => {
+  const area = useStageArea();
+  const t = useSeconds();
+  const p = Math.min(1, Math.max(0, (t - from) / Math.max(0.1, to - from)));
+  return (
+    <div style={{ position: "absolute", top: -(area.variant === "cheia" ? CHEIA_TOP : 0), left: 0, width: 1080, height: 1920, overflow: "hidden" }}>
+      <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1 + 0.06 * p})` }} />
+    </div>
+  );
+};

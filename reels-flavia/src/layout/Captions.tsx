@@ -35,13 +35,13 @@ const clean = (w: string) => {
 };
 
 /** Legenda palavra por palavra na divisa entre animação e rosto. A palavra falada acende em dourado. */
-export const Captions: React.FC<{ words: Word[]; top?: number }> = ({ words, top = STAGE_HEIGHT - 62 }) => {
+export const Captions: React.FC<{ words: Word[]; top?: number; oculta?: [number, number][] }> = ({ words, top = STAGE_HEIGHT - 62, oculta = [] }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = (frame / fps) * ritmo.velocidade;
   const chunks = useMemo(() => toChunks(words), [words]);
   const idx = chunks.findIndex((c, i) => t >= c.start && t < (chunks[i + 1]?.start ?? c.end + 0.4));
-  if (idx < 0) return null;
+  if (idx < 0 || oculta.some(([a, b]) => t >= a && t < b)) return null;
   const chunk = chunks[idx];
   const pop = spring({ frame: Math.round((t - chunk.start) * fps), fps, config: { damping: 12, mass: 0.5 } });
 
