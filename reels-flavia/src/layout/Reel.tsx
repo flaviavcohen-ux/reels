@@ -27,7 +27,7 @@ export const Reel: React.FC<{ def: ReelDef; transcript: Transcript }> = ({ def, 
       {/* Na tela cheia o vídeo fica atrás das cenas; nos outros, o fundo rosé fica atrás do vídeo. */}
       {variant === "cheia" ? face : stage}
       {variant === "cheia" ? stage : face}
-      {!def.semLegenda && <Captions words={transcript.words} oculta={def.legendaOculta} top={def.legendaTop ?? (variant === "cheia" ? 960 : variant === "moldura" ? MOLDURA_TOP - 74 : undefined)} />}
+      {!def.semLegenda && <Captions words={transcript.words} oculta={def.legendaOculta} alturas={def.legendaAltura} top={def.legendaTop ?? (variant === "cheia" ? 960 : variant === "moldura" ? MOLDURA_TOP - 74 : undefined)} />}
     </AbsoluteFill>
   );
 };

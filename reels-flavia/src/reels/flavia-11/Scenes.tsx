@@ -7,6 +7,7 @@ import { Scene } from "../../kit";
 // Brilho Glow · Always Fit (publi) – versão final com o roteiro novo.
 // Gancho (áudio novo) → praia/treino/SUP (só a voz) → cuidados (áudio novo) → produto (vídeo do glow no sol)
 // → "sem precisar ficar horas no sol" (áudio novo) → CTA. Tempos = segundos da fala já cortada.
+// 43,5–53,5 (ela passando o produto no braço): sem caixas e com a legenda no alto, pra não cobrir o braço.
 
 const C: React.FC<{ from: number; to: number; amarela: string; branca?: string; y?: number }> = ({ from, to, amarela, branca, y = 1390 }) => (
   <Scene from={from} to={to} bare>
@@ -26,8 +27,6 @@ export const Flavia11Scenes: React.FC = () => (
       <FotoTelaCheia src="reels/flavia-11/produto.jpg" from={40.85} to={43.5} />
     </Scene>
     <C from={40.9} to={43.5} amarela="Brilho Glow ✨" branca="Always Fit" y={440} />
-    <C from={43.5} to={47.7} amarela="Partículas iluminadoras" branca="+ óleo de amêndoas doces e vitamina E" />
-    <C from={49.36} to={53.5} amarela="Sem precisar ficar horas no sol ☀️" />
     <C from={53.59} to={59.46} amarela="Comenta GLOW 👇" branca="que eu te mando o link" />
     {/* Selo por último: fica por cima da foto do produto */}
     <Publicidade y={230} />

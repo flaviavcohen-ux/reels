@@ -91,5 +91,5 @@ export const reels: ReelDef[] = [
   // Brilho Glow v2: começo só com a voz dela sobre praia/treino/fotos, depois o produto
   { id: "flavia-10", layout: "cheia", Scenes: Flavia10Scenes, velocidade: 1.1, legendaOculta: [[28.95, 31.55]] },
   // Brilho Glow – versão final (roteiro novo com os 3 áudios gravados em 08/12)
-  { id: "flavia-11", layout: "cheia", Scenes: Flavia11Scenes, velocidade: 1.1, legendaOculta: [[40.85, 43.5]] },
+  { id: "flavia-11", layout: "cheia", Scenes: Flavia11Scenes, velocidade: 1.1, legendaOculta: [[40.85, 43.5]], legendaAltura: [{ from: 43.5, to: 53.55, top: 235 }] },
 ];

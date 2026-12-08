@@ -35,7 +35,12 @@ const clean = (w: string) => {
 };
 
 /** Legenda palavra por palavra na divisa entre animação e rosto. A palavra falada acende em dourado. */
-export const Captions: React.FC<{ words: Word[]; top?: number; oculta?: [number, number][] }> = ({ words, top = STAGE_HEIGHT - 62, oculta = [] }) => {
+export const Captions: React.FC<{ words: Word[]; top?: number; oculta?: [number, number][]; alturas?: { from: number; to: number; top: number }[] }> = ({
+  words,
+  top: topPadrao = STAGE_HEIGHT - 62,
+  oculta = [],
+  alturas = [],
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = (frame / fps) * ritmo.velocidade;
@@ -43,6 +48,7 @@ export const Captions: React.FC<{ words: Word[]; top?: number; oculta?: [number,
   const idx = chunks.findIndex((c, i) => t >= c.start && t < (chunks[i + 1]?.start ?? c.end + 0.4));
   if (idx < 0 || oculta.some(([a, b]) => t >= a && t < b)) return null;
   const chunk = chunks[idx];
+  const top = alturas.find((a) => t >= a.from && t < a.to)?.top ?? topPadrao;
   const pop = spring({ frame: Math.round((t - chunk.start) * fps), fps, config: { damping: 12, mass: 0.5 } });
 
   return (

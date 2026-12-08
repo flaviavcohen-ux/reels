@@ -27,6 +27,8 @@ export type ReelDef = {
   paleta?: "rose" | "nude";
   /** Posição vertical da legenda palavra por palavra (px do topo), quando a padrão cobre algo importante. */
   legendaTop?: number;
+  /** Trechos (segundos da fala) com a legenda em outra altura, ex.: no alto quando a mão/braço aparece embaixo. */
+  legendaAltura?: { from: number; to: number; top: number }[];
   /** Trechos (segundos da fala) em que a legenda some, ex.: enquanto uma foto do produto ocupa a tela. */
   legendaOculta?: [number, number][];
   /** Sem a legenda palavra por palavra (ex.: versão para pôr música no Instagram). */
