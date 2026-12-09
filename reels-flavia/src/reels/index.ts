@@ -99,7 +99,7 @@ export const reels: ReelDef[] = [
     layout: "cheia",
     Scenes: Flavia12Scenes,
     velocidade: 1.1,
-    legendaOculta: [[35.58, 38.1]],
-    legendaAltura: [{ from: 38.1, to: 48.05, top: 140 }],
+    legendaOculta: [[35.58, 38.3]],
+    legendaAltura: [{ from: 38.3, to: 48.05, top: 140 }],
   },
 ];
