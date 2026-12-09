@@ -1,0 +1,776 @@
+{
+ "duration": 54.222,
+ "language": "pt",
+ "words": [
+  {
+   "word": "Gente,",
+   "start": 0.08,
+   "end": 0.509
+  },
+  {
+   "word": "olha",
+   "start": 0.969,
+   "end": 1.149
+  },
+  {
+   "word": "só",
+   "start": 1.149,
+   "end": 1.469
+  },
+  {
+   "word": "esse",
+   "start": 1.469,
+   "end": 1.769
+  },
+  {
+   "word": "dia",
+   "start": 1.769,
+   "end": 2.149
+  },
+  {
+   "word": "aqui.",
+   "start": 2.149,
+   "end": 2.569
+  },
+  {
+   "word": "Rio",
+   "start": 2.745,
+   "end": 3.017
+  },
+  {
+   "word": "de",
+   "start": 3.017,
+   "end": 3.157
+  },
+  {
+   "word": "Janeiro,",
+   "start": 3.157,
+   "end": 3.557
+  },
+  {
+   "word": "Copacabana,",
+   "start": 3.757,
+   "end": 4.497
+  },
+  {
+   "word": "sol,",
+   "start": 4.717,
+   "end": 5.137
+  },
+  {
+   "word": "mar,",
+   "start": 5.303,
+   "end": 5.743
+  },
+  {
+   "word": "água",
+   "start": 5.983,
+   "end": 6.263
+  },
+  {
+   "word": "geladinha,",
+   "start": 6.263,
+   "end": 6.943
+  },
+  {
+   "word": "esse",
+   "start": 7.203,
+   "end": 7.503
+  },
+  {
+   "word": "é",
+   "start": 7.503,
+   "end": 7.783
+  },
+  {
+   "word": "o",
+   "start": 7.783,
+   "end": 7.983
+  },
+  {
+   "word": "meu",
+   "start": 7.983,
+   "end": 8.343
+  },
+  {
+   "word": "momento",
+   "start": 8.343,
+   "end": 8.843
+  },
+  {
+   "word": "do",
+   "start": 8.843,
+   "end": 9.023
+  },
+  {
+   "word": "ano.",
+   "start": 9.023,
+   "end": 9.263
+  },
+  {
+   "word": "E",
+   "start": 9.523,
+   "end": 9.625
+  },
+  {
+   "word": "quem",
+   "start": 9.625,
+   "end": 9.765
+  },
+  {
+   "word": "me",
+   "start": 9.765,
+   "end": 9.885
+  },
+  {
+   "word": "acompanha",
+   "start": 9.885,
+   "end": 10.205
+  },
+  {
+   "word": "aqui",
+   "start": 10.205,
+   "end": 10.365
+  },
+  {
+   "word": "sabe",
+   "start": 10.365,
+   "end": 10.645
+  },
+  {
+   "word": "que",
+   "start": 10.645,
+   "end": 10.805
+  },
+  {
+   "word": "eu",
+   "start": 10.805,
+   "end": 10.885
+  },
+  {
+   "word": "sou",
+   "start": 10.885,
+   "end": 11.145
+  },
+  {
+   "word": "bem",
+   "start": 11.145,
+   "end": 11.765
+  },
+  {
+   "word": "branquinha,",
+   "start": 11.765,
+   "end": 12.425
+  },
+  {
+   "word": "toda",
+   "start": 12.647,
+   "end": 12.907
+  },
+  {
+   "word": "sardentinha,",
+   "start": 12.907,
+   "end": 13.687
+  },
+  {
+   "word": "daquelas",
+   "start": 13.807,
+   "end": 14.147
+  },
+  {
+   "word": "que",
+   "start": 14.147,
+   "end": 14.267
+  },
+  {
+   "word": "ficam",
+   "start": 14.267,
+   "end": 14.487
+  },
+  {
+   "word": "vermelhas",
+   "start": 14.487,
+   "end": 14.987
+  },
+  {
+   "word": "bem",
+   "start": 14.987,
+   "end": 15.347
+  },
+  {
+   "word": "rapidinho,",
+   "start": 15.347,
+   "end": 15.987
+  },
+  {
+   "word": "mas",
+   "start": 16.147,
+   "end": 16.309
+  },
+  {
+   "word": "mesmo",
+   "start": 16.309,
+   "end": 16.569
+  },
+  {
+   "word": "assim",
+   "start": 16.569,
+   "end": 16.829
+  },
+  {
+   "word": "eu",
+   "start": 16.829,
+   "end": 17.009
+  },
+  {
+   "word": "amo",
+   "start": 17.009,
+   "end": 17.229
+  },
+  {
+   "word": "pegar",
+   "start": 17.229,
+   "end": 17.489
+  },
+  {
+   "word": "sol,",
+   "start": 17.489,
+   "end": 17.829
+  },
+  {
+   "word": "eu",
+   "start": 18.049,
+   "end": 18.149
+  },
+  {
+   "word": "amo",
+   "start": 18.149,
+   "end": 18.349
+  },
+  {
+   "word": "uma",
+   "start": 18.349,
+   "end": 18.529
+  },
+  {
+   "word": "aula",
+   "start": 18.529,
+   "end": 18.729
+  },
+  {
+   "word": "de",
+   "start": 18.729,
+   "end": 18.889
+  },
+  {
+   "word": "SUP,",
+   "start": 18.889,
+   "end": 19.169
+  },
+  {
+   "word": "eu",
+   "start": 19.209,
+   "end": 19.429
+  },
+  {
+   "word": "amo",
+   "start": 19.429,
+   "end": 19.649
+  },
+  {
+   "word": "uma",
+   "start": 19.649,
+   "end": 19.809
+  },
+  {
+   "word": "corridinha",
+   "start": 19.809,
+   "end": 20.289
+  },
+  {
+   "word": "na",
+   "start": 20.289,
+   "end": 20.449
+  },
+  {
+   "word": "orla,",
+   "start": 20.449,
+   "end": 20.829
+  },
+  {
+   "word": "eu",
+   "start": 21.009,
+   "end": 21.309
+  },
+  {
+   "word": "amo",
+   "start": 21.309,
+   "end": 21.589
+  },
+  {
+   "word": "a",
+   "start": 21.589,
+   "end": 21.889
+  },
+  {
+   "word": "melhor",
+   "start": 21.889,
+   "end": 22.209
+  },
+  {
+   "word": "estação",
+   "start": 22.209,
+   "end": 22.649
+  },
+  {
+   "word": "do",
+   "start": 22.649,
+   "end": 22.789
+  },
+  {
+   "word": "ano.",
+   "start": 22.789,
+   "end": 23.049
+  },
+  {
+   "word": "Por",
+   "start": 23.049,
+   "end": 23.429
+  },
+  {
+   "word": "isso,",
+   "start": 23.429,
+   "end": 23.729
+  },
+  {
+   "word": "o",
+   "start": 23.829,
+   "end": 23.889
+  },
+  {
+   "word": "meu",
+   "start": 23.889,
+   "end": 23.969
+  },
+  {
+   "word": "verão",
+   "start": 23.969,
+   "end": 24.269
+  },
+  {
+   "word": "tem",
+   "start": 24.269,
+   "end": 24.449
+  },
+  {
+   "word": "regra,",
+   "start": 24.449,
+   "end": 24.929
+  },
+  {
+   "word": "protetor",
+   "start": 25.049,
+   "end": 25.569
+  },
+  {
+   "word": "sempre,",
+   "start": 25.569,
+   "end": 26.009
+  },
+  {
+   "word": "reaplicar,",
+   "start": 26.289,
+   "end": 26.949
+  },
+  {
+   "word": "fugir",
+   "start": 27.109,
+   "end": 27.489
+  },
+  {
+   "word": "do",
+   "start": 27.489,
+   "end": 27.629
+  },
+  {
+   "word": "sol",
+   "start": 27.629,
+   "end": 27.789
+  },
+  {
+   "word": "mais",
+   "start": 27.789,
+   "end": 28.029
+  },
+  {
+   "word": "forte",
+   "start": 28.029,
+   "end": 28.449
+  },
+  {
+   "word": "e",
+   "start": 28.449,
+   "end": 28.709
+  },
+  {
+   "word": "muita",
+   "start": 28.709,
+   "end": 29.149
+  },
+  {
+   "word": "hidratação.",
+   "start": 29.149,
+   "end": 29.729
+  },
+  {
+   "word": "Na",
+   "start": 29.929,
+   "end": 30.02
+  },
+  {
+   "word": "pele",
+   "start": 30.02,
+   "end": 30.28
+  },
+  {
+   "word": "sardentinha",
+   "start": 30.28,
+   "end": 30.98
+  },
+  {
+   "word": "fica",
+   "start": 30.98,
+   "end": 31.26
+  },
+  {
+   "word": "lindo,",
+   "start": 31.26,
+   "end": 31.76
+  },
+  {
+   "word": "parece",
+   "start": 31.78,
+   "end": 32.28
+  },
+  {
+   "word": "que",
+   "start": 32.28,
+   "end": 32.44
+  },
+  {
+   "word": "você",
+   "start": 32.44,
+   "end": 32.58
+  },
+  {
+   "word": "acabou",
+   "start": 32.58,
+   "end": 32.9
+  },
+  {
+   "word": "de",
+   "start": 32.9,
+   "end": 33.28
+  },
+  {
+   "word": "sair",
+   "start": 33.28,
+   "end": 33.6
+  },
+  {
+   "word": "do",
+   "start": 33.6,
+   "end": 34.02
+  },
+  {
+   "word": "mar.",
+   "start": 34.02,
+   "end": 34.26
+  },
+  {
+   "word": "Esse",
+   "start": 34.56,
+   "end": 34.96
+  },
+  {
+   "word": "daqui",
+   "start": 34.96,
+   "end": 35.24
+  },
+  {
+   "word": "é",
+   "start": 35.24,
+   "end": 35.58
+  },
+  {
+   "word": "o",
+   "start": 35.58,
+   "end": 35.7
+  },
+  {
+   "word": "Brilho",
+   "start": 35.7,
+   "end": 36.14
+  },
+  {
+   "word": "Glow",
+   "start": 36.14,
+   "end": 36.6
+  },
+  {
+   "word": "da",
+   "start": 36.6,
+   "end": 36.98
+  },
+  {
+   "word": "Always",
+   "start": 36.98,
+   "end": 37.5
+  },
+  {
+   "word": "Fit.",
+   "start": 37.5,
+   "end": 37.9
+  },
+  {
+   "word": "Tem",
+   "start": 38.14,
+   "end": 38.38
+  },
+  {
+   "word": "partículas",
+   "start": 38.381,
+   "end": 38.863
+  },
+  {
+   "word": "iluminadoras,",
+   "start": 38.863,
+   "end": 39.723
+  },
+  {
+   "word": "óleo",
+   "start": 39.943,
+   "end": 40.143
+  },
+  {
+   "word": "de",
+   "start": 40.143,
+   "end": 40.283
+  },
+  {
+   "word": "amêndoas",
+   "start": 40.283,
+   "end": 40.823
+  },
+  {
+   "word": "doces",
+   "start": 40.823,
+   "end": 41.283
+  },
+  {
+   "word": "e",
+   "start": 41.283,
+   "end": 41.543
+  },
+  {
+   "word": "vitamina",
+   "start": 41.543,
+   "end": 42.043
+  },
+  {
+   "word": "E.",
+   "start": 42.043,
+   "end": 42.223
+  },
+  {
+   "word": "Olha",
+   "start": 42.523,
+   "end": 42.763
+  },
+  {
+   "word": "como",
+   "start": 42.763,
+   "end": 42.983
+  },
+  {
+   "word": "fica",
+   "start": 42.983,
+   "end": 43.303
+  },
+  {
+   "word": "lindo",
+   "start": 43.303,
+   "end": 43.583
+  },
+  {
+   "word": "no",
+   "start": 43.583,
+   "end": 43.743
+  },
+  {
+   "word": "corpo.",
+   "start": 43.743,
+   "end": 44.123
+  },
+  {
+   "word": "E o",
+   "start": 44.343,
+   "end": 44.511
+  },
+  {
+   "word": "melhor,",
+   "start": 44.512,
+   "end": 44.695
+  },
+  {
+   "word": "eu",
+   "start": 44.995,
+   "end": 45.115
+  },
+  {
+   "word": "tenho",
+   "start": 45.115,
+   "end": 45.295
+  },
+  {
+   "word": "esse",
+   "start": 45.295,
+   "end": 45.535
+  },
+  {
+   "word": "glow",
+   "start": 45.535,
+   "end": 45.835
+  },
+  {
+   "word": "sem",
+   "start": 45.835,
+   "end": 46.295
+  },
+  {
+   "word": "precisar",
+   "start": 46.295,
+   "end": 46.755
+  },
+  {
+   "word": "ficar",
+   "start": 46.755,
+   "end": 47.015
+  },
+  {
+   "word": "horas",
+   "start": 47.015,
+   "end": 47.615
+  },
+  {
+   "word": "no",
+   "start": 47.615,
+   "end": 47.795
+  },
+  {
+   "word": "sol.",
+   "start": 47.795,
+   "end": 48.055
+  },
+  {
+   "word": "Se",
+   "start": 48.055,
+   "end": 48.426
+  },
+  {
+   "word": "você",
+   "start": 48.427,
+   "end": 48.569
+  },
+  {
+   "word": "também",
+   "start": 48.569,
+   "end": 48.789
+  },
+  {
+   "word": "quer",
+   "start": 48.789,
+   "end": 49.009
+  },
+  {
+   "word": "esse",
+   "start": 49.009,
+   "end": 49.249
+  },
+  {
+   "word": "glow",
+   "start": 49.249,
+   "end": 49.609
+  },
+  {
+   "word": "maravilhoso",
+   "start": 49.609,
+   "end": 50.609
+  },
+  {
+   "word": "para",
+   "start": 50.609,
+   "end": 50.849
+  },
+  {
+   "word": "o",
+   "start": 50.849,
+   "end": 50.949
+  },
+  {
+   "word": "verão,",
+   "start": 50.949,
+   "end": 51.309
+  },
+  {
+   "word": "comenta",
+   "start": 51.469,
+   "end": 51.929
+  },
+  {
+   "word": "GLOW",
+   "start": 52.049,
+   "end": 52.229
+  },
+  {
+   "word": "aqui",
+   "start": 52.229,
+   "end": 52.429
+  },
+  {
+   "word": "embaixo",
+   "start": 52.429,
+   "end": 52.849
+  },
+  {
+   "word": "que",
+   "start": 52.849,
+   "end": 53.049
+  },
+  {
+   "word": "eu",
+   "start": 53.049,
+   "end": 53.129
+  },
+  {
+   "word": "te",
+   "start": 53.129,
+   "end": 53.229
+  },
+  {
+   "word": "mando",
+   "start": 53.229,
+   "end": 53.469
+  },
+  {
+   "word": "o",
+   "start": 53.469,
+   "end": 53.549
+  },
+  {
+   "word": "link.",
+   "start": 53.549,
+   "end": 53.769
+  }
+ ]
+}
