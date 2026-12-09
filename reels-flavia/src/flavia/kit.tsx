@@ -553,3 +553,30 @@ export const FotoTelaCheia: React.FC<{ src: string; from: number; to: number }> 
     </div>
   );
 };
+
+/** Etiqueta pequena num ponto da tela (ex.: "COM" / "SEM" apontando cada braço). Use dentro de uma <Scene bare>. */
+export const Rotulo: React.FC<{ at: number; x: number; y: number; texto: string; destaque?: boolean }> = ({ at, x, y, texto, destaque }) => {
+  const area = useStageArea();
+  return (
+    <div style={{ position: "absolute", top: y - (area.variant === "cheia" ? CHEIA_TOP : 0), left: x }}>
+      <Appear at={at} from="scale">
+        <div
+          style={{
+            fontFamily: font.body,
+            fontWeight: 800,
+            fontSize: 54,
+            letterSpacing: 2,
+            padding: "12px 28px",
+            borderRadius: 40,
+            color: "#111",
+            background: destaque ? AMARELO_FLAVIA : "#FFFFFF",
+            boxShadow: "0 10px 26px rgba(0,0,0,0.3)",
+            whiteSpace: "nowrap",
+          }}
+        >
+          {texto}
+        </div>
+      </Appear>
+    </div>
+  );
+};

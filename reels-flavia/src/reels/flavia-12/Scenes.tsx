@@ -1,6 +1,6 @@
 import React from "react";
 import { CaixasGancho } from "../../flavia/CaixasGancho";
-import { FotoTelaCheia } from "../../flavia/kit";
+import { FotoTelaCheia, Rotulo } from "../../flavia/kit";
 import { Publicidade } from "../../flavia/Publicidade";
 import { Scene } from "../../kit";
 
@@ -26,6 +26,11 @@ export const Flavia12Scenes: React.FC = () => (
       <FotoTelaCheia src="reels/flavia-12/produto.jpg" from={35.58} to={38.1} />
     </Scene>
     <C from={35.62} to={38.1} amarela="Brilho Glow ✨" branca="Always Fit" y={440} />
+    {/* Os dois braços lado a lado: o da esquerda já com o Brilho Glow, o da direita ainda sem */}
+    <Scene from={41.35} to={44.3} bare>
+      <Rotulo at={41.4} x={210} y={1430} texto="COM ✨" destaque />
+      <Rotulo at={41.7} x={720} y={1270} texto="SEM" />
+    </Scene>
     <C from={48.05} to={54.22} amarela="Comenta GLOW 👇" branca="que eu te mando o link" />
     {/* Selo por último: fica por cima da foto do produto */}
     <Publicidade y={230} />
