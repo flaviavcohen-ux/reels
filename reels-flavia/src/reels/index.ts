@@ -11,6 +11,7 @@ import { Flavia09Scenes } from "./flavia-09/Scenes";
 import { Flavia10Scenes } from "./flavia-10/Scenes";
 import { Flavia11Scenes } from "./flavia-11/Scenes";
 import { Flavia12Scenes } from "./flavia-12/Scenes";
+import { Flavia13Scenes } from "./flavia-13/Scenes";
 import { GlowCompleto, GlowEnxuto, GlowEstudio, GlowStory, GlowVerao, GlowVerao2, Story1, Story2, Story3 } from "./flavia-08/Stories";
 
 // Cada Reel novo entra aqui. Exemplo de Reel real em references/exemplo-reel.md da skill.
@@ -102,4 +103,6 @@ export const reels: ReelDef[] = [
     legendaOculta: [[35.58, 38.3]],
     legendaAltura: [{ from: 38.3, to: 48.05, top: 140 }],
   },
+  // Khan na hora da comida (sem publi)
+  { id: "flavia-13", layout: "cheia", Scenes: Flavia13Scenes, velocidade: 1.1, legendaAltura: [{ from: 15.1, to: 28.2, top: 1190 }] },
 ];
