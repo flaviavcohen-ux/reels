@@ -101,7 +101,7 @@ export const reels: ReelDef[] = [
     Scenes: Flavia12Scenes,
     velocidade: 1.1,
     legendaOculta: [[35.58, 38.3]],
-    legendaAltura: [{ from: 34.5, to: 48.05, top: 140 }],
+    legendaAltura: [{ from: 34.5, to: 60, top: 140 }],
   },
   // Khan na hora da comida (sem publi)
   { id: "flavia-13", layout: "cheia", Scenes: Flavia13Scenes, velocidade: 1.1, legendaAltura: [{ from: 0, to: 15.1, top: 620 }, { from: 15.1, to: 28.2, top: 1190 }, { from: 28.2, to: 45, top: 620 }] },

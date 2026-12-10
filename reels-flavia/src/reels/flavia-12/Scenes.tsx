@@ -31,7 +31,7 @@ export const Flavia12Scenes: React.FC = () => (
       <Rotulo at={42.05} x={640} y={1450} texto="COM ✨" destaque />
       <Rotulo at={42.3} x={110} y={1450} texto="SEM" />
     </Scene>
-    <C from={48.05} to={54.22} amarela="Comenta GLOW 👇" branca="que eu te mando o link" />
+    <C from={48.05} to={54.22} amarela="Comenta GLOW 👇" branca="que eu te mando o link" y={440} />
     {/* Selo por último: fica por cima da foto do produto */}
     <Publicidade y={230} />
   </>
