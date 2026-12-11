@@ -12,6 +12,7 @@ import { Flavia10Scenes } from "./flavia-10/Scenes";
 import { Flavia11Scenes } from "./flavia-11/Scenes";
 import { Flavia12Scenes } from "./flavia-12/Scenes";
 import { Flavia13Scenes } from "./flavia-13/Scenes";
+import { Flavia14Scenes } from "./flavia-14/Scenes";
 import { GlowCompleto, GlowEnxuto, GlowEstudio, GlowStory, GlowVerao, GlowVerao2, Story1, Story2, Story3 } from "./flavia-08/Stories";
 
 // Cada Reel novo entra aqui. Exemplo de Reel real em references/exemplo-reel.md da skill.
@@ -105,4 +106,6 @@ export const reels: ReelDef[] = [
   },
   // Khan na hora da comida (sem publi)
   { id: "flavia-13", layout: "cheia", Scenes: Flavia13Scenes, velocidade: 1.1, legendaAltura: [{ from: 0, to: 15.1, top: 620 }, { from: 15.1, to: 28.2, top: 1190 }, { from: 28.2, to: 45, top: 620 }] },
+  // Story do Brilho Glow só com o take de biquíni (sem áudio, para música no Instagram)
+  { id: "flavia-14", layout: "cheia", Scenes: Flavia14Scenes, semAudio: true, semLegenda: true },
 ];
