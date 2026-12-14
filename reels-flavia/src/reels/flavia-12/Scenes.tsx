@@ -26,10 +26,12 @@ export const Flavia12Scenes: React.FC = () => (
       <FotoTelaCheia src="reels/flavia-12/produto.jpg" from={37.05} to={38.2} />
     </Scene>
     <C from={35.62} to={38.3} amarela="Brilho Glow ✨" branca="Always Fit" y={440} />
-    {/* Comparação (take novo): antebraço esquerdo dela (lado direito da tela) já com o Brilho Glow, o direito ainda sem */}
-    <Scene from={42.4} to={44.3} bare>
-      <Rotulo at={42.45} x={640} y={1450} texto="COM ✨" destaque />
-      <Rotulo at={42.7} x={110} y={1450} texto="SEM" />
+    {/* Comparação (closes de 14/12, câmera traseira): ombro direito sem → ombro esquerdo com Glow */}
+    <Scene from={42.43} to={43.03} bare>
+      <Rotulo at={42.46} x={110} y={1450} texto="SEM" />
+    </Scene>
+    <Scene from={43.03} to={44.5} bare>
+      <Rotulo at={43.06} x={640} y={1450} texto="COM ✨" destaque />
     </Scene>
     <C from={48.05} to={54.22} amarela="Comenta GLOW 👇" branca="que eu te mando o link" y={440} />
     {/* Selo por último: fica por cima da foto do produto */}
