@@ -108,4 +108,6 @@ export const reels: ReelDef[] = [
   { id: "flavia-13", layout: "cheia", Scenes: Flavia13Scenes, velocidade: 1.1, legendaAltura: [{ from: 0, to: 15.1, top: 620 }, { from: 15.1, to: 28.2, top: 1190 }, { from: 28.2, to: 45, top: 620 }] },
   // Story do Brilho Glow só com o take de biquíni (sem áudio, para música no Instagram)
   { id: "flavia-14", layout: "cheia", Scenes: Flavia14Scenes, semAudio: true, semLegenda: true },
+  // Teste do final com o top marrom (só para comparar o finalzinho)
+  { id: "flavia-12b", layout: "cheia", Scenes: Flavia12Scenes, velocidade: 1.1, legendaOculta: [[37.05, 38.2]], legendaAltura: [{ from: 34.5, to: 60, top: 140 }] },
 ];
