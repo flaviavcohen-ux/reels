@@ -1,5 +1,5 @@
 {
- "duration": 54.206,
+ "duration": 54.259,
  "language": "pt",
  "words": [
   {
@@ -615,162 +615,162 @@
   {
    "word": "E o",
    "start": 44.343,
-   "end": 44.511
+   "end": 44.531
   },
   {
    "word": "melhor,",
-   "start": 44.512,
-   "end": 44.695
+   "start": 44.532,
+   "end": 44.748
   },
   {
    "word": "eu",
-   "start": 44.995,
-   "end": 45.115
+   "start": 45.048,
+   "end": 45.168
   },
   {
    "word": "tenho",
-   "start": 45.115,
-   "end": 45.295
+   "start": 45.168,
+   "end": 45.348
   },
   {
    "word": "esse",
-   "start": 45.295,
-   "end": 45.535
+   "start": 45.348,
+   "end": 45.588
   },
   {
    "word": "glow",
-   "start": 45.535,
-   "end": 45.835
+   "start": 45.588,
+   "end": 45.888
   },
   {
    "word": "sem",
-   "start": 45.835,
-   "end": 46.295
+   "start": 45.888,
+   "end": 46.348
   },
   {
    "word": "precisar",
-   "start": 46.295,
-   "end": 46.755
+   "start": 46.348,
+   "end": 46.808
   },
   {
    "word": "ficar",
-   "start": 46.755,
-   "end": 47.015
+   "start": 46.808,
+   "end": 47.068
   },
   {
    "word": "horas",
-   "start": 47.015,
-   "end": 47.615
+   "start": 47.068,
+   "end": 47.668
   },
   {
    "word": "no",
-   "start": 47.615,
-   "end": 47.795
+   "start": 47.668,
+   "end": 47.848
   },
   {
    "word": "sol.",
-   "start": 47.795,
-   "end": 48.055
+   "start": 47.848,
+   "end": 48.108
   },
   {
    "word": "Se",
-   "start": 48.055,
-   "end": 48.426
+   "start": 48.108,
+   "end": 48.446
   },
   {
    "word": "você",
-   "start": 48.427,
-   "end": 48.553
+   "start": 48.447,
+   "end": 48.606
   },
   {
    "word": "também",
-   "start": 48.553,
-   "end": 48.773
+   "start": 48.606,
+   "end": 48.826
   },
   {
    "word": "quer",
-   "start": 48.773,
-   "end": 48.993
+   "start": 48.826,
+   "end": 49.046
   },
   {
    "word": "esse",
-   "start": 48.993,
-   "end": 49.233
+   "start": 49.046,
+   "end": 49.286
   },
   {
    "word": "glow",
-   "start": 49.233,
-   "end": 49.593
+   "start": 49.286,
+   "end": 49.646
   },
   {
    "word": "maravilhoso",
-   "start": 49.593,
-   "end": 50.593
+   "start": 49.646,
+   "end": 50.646
   },
   {
    "word": "para",
-   "start": 50.593,
-   "end": 50.833
+   "start": 50.646,
+   "end": 50.886
   },
   {
    "word": "o",
-   "start": 50.833,
-   "end": 50.933
+   "start": 50.886,
+   "end": 50.986
   },
   {
    "word": "verão,",
-   "start": 50.933,
-   "end": 51.293
+   "start": 50.986,
+   "end": 51.346
   },
   {
    "word": "comenta",
-   "start": 51.453,
-   "end": 51.913
+   "start": 51.506,
+   "end": 51.966
   },
   {
    "word": "GLOW",
-   "start": 52.033,
-   "end": 52.213
+   "start": 52.086,
+   "end": 52.266
   },
   {
    "word": "aqui",
-   "start": 52.213,
-   "end": 52.413
+   "start": 52.266,
+   "end": 52.466
   },
   {
    "word": "embaixo",
-   "start": 52.413,
-   "end": 52.833
+   "start": 52.466,
+   "end": 52.886
   },
   {
    "word": "que",
-   "start": 52.833,
-   "end": 53.033
+   "start": 52.886,
+   "end": 53.086
   },
   {
    "word": "eu",
-   "start": 53.033,
-   "end": 53.113
+   "start": 53.086,
+   "end": 53.166
   },
   {
    "word": "te",
-   "start": 53.113,
-   "end": 53.213
+   "start": 53.166,
+   "end": 53.266
   },
   {
    "word": "mando",
-   "start": 53.213,
-   "end": 53.453
+   "start": 53.266,
+   "end": 53.506
   },
   {
    "word": "o",
-   "start": 53.453,
-   "end": 53.533
+   "start": 53.506,
+   "end": 53.586
   },
   {
    "word": "link.",
-   "start": 53.533,
-   "end": 53.753
+   "start": 53.586,
+   "end": 53.806
   }
  ]
 }
