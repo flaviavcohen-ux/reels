@@ -21,15 +21,15 @@ export const Flavia12Scenes: React.FC = () => (
     <C from={9.52} to={15.9} amarela="Branquinha e sardentinha 🙋‍♀️" branca="e fico vermelha rapidinho" />
     <C from={23.05} to={29.85} amarela="Meu verão tem regra ☀️" branca="protetor sempre · reaplicar · sombra · hidratação" />
     <C from={29.93} to={34.45} amarela="Um brilho no corpo ✨" branca="parece que acabou de sair do mar 🌊" />
-    {/* Foto do produto no sol enquanto ela fala "o Brilho Glow da Always Fit" */}
-    <Scene from={35.58} to={38.3} bare>
-      <FotoTelaCheia src="reels/flavia-12/produto.jpg" from={35.58} to={38.3} />
+    {/* Biquíni mostrando o frasco (34,3–37) → foto do produto no "Always Fit" */}
+    <Scene from={37.05} to={38.2} bare>
+      <FotoTelaCheia src="reels/flavia-12/produto.jpg" from={37.05} to={38.2} />
     </Scene>
     <C from={35.62} to={38.3} amarela="Brilho Glow ✨" branca="Always Fit" y={440} />
     {/* Comparação (take novo): antebraço esquerdo dela (lado direito da tela) já com o Brilho Glow, o direito ainda sem */}
-    <Scene from={42.0} to={44.3} bare>
-      <Rotulo at={42.05} x={640} y={1450} texto="COM ✨" destaque />
-      <Rotulo at={42.3} x={110} y={1450} texto="SEM" />
+    <Scene from={42.4} to={44.3} bare>
+      <Rotulo at={42.45} x={640} y={1450} texto="COM ✨" destaque />
+      <Rotulo at={42.7} x={110} y={1450} texto="SEM" />
     </Scene>
     <C from={48.05} to={54.22} amarela="Comenta GLOW 👇" branca="que eu te mando o link" y={440} />
     {/* Selo por último: fica por cima da foto do produto */}
