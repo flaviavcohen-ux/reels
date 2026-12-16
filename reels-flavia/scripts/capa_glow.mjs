@@ -17,8 +17,8 @@ const capas = {
     <div class="bg" style="top:240px;bottom:240px;background-image:url(praia.jpg)"></div>
     <div class="cx" style="top:300px"><div class="b am">meu glow de verão ☀️</div><div class="b br">sem ficar horas no sol</div></div>`,
   "capa-C-areia": `<div class="bg" style="background-image:url(areia.jpg);filter:blur(40px) brightness(.95);transform:scale(1.2)"></div>
-    <div class="bg" style="top:200px;bottom:200px;background-image:url(areia.jpg);-webkit-mask-image:linear-gradient(transparent 0,#000 60px,#000 calc(100% - 60px),transparent 100%)"></div>
-    <div class="cx" style="top:262px;gap:10px"><div class="b am" style="font-size:58px;padding:12px 30px">meu glow de verão ☀️</div><div class="b br" style="font-size:44px;padding:10px 28px">sem ficar horas no sol</div></div>`,
+    <div class="bg" style="top:300px;bottom:120px;background-image:url(areia.jpg);-webkit-mask-image:linear-gradient(transparent 0,#000 80px,#000 calc(100% - 60px),transparent 100%)"></div>
+    <div class="cx" style="top:250px;gap:10px"><div class="b am" style="font-size:96px;line-height:1.05;padding:12px 34px;letter-spacing:-1px">MEU GLOW</div><div class="b am" style="font-size:96px;line-height:1.05;padding:12px 34px;letter-spacing:-1px">DE VERÃO ☀️</div></div>`,
 };
 const b = await chromium.launch();
 const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
