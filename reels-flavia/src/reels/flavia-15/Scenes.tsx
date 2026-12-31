@@ -70,5 +70,7 @@ export const Flavia15Scenes: React.FC = () => (
       </Topo>
     </Scene>
 
+
+    <C from={68.3} to={71} amarela="Feliz Ano Novo ✨" />
   </>
 );
