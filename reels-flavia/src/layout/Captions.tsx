@@ -35,7 +35,8 @@ const clean = (w: string) => {
 };
 
 /** Legenda palavra por palavra na divisa entre animação e rosto. A palavra falada acende em dourado. */
-export const Captions: React.FC<{ words: Word[]; top?: number; oculta?: [number, number][]; alturas?: { from: number; to: number; top: number }[] }> = ({
+export const Captions: React.FC<{ discreta?: boolean; words: Word[]; top?: number; oculta?: [number, number][]; alturas?: { from: number; to: number; top: number }[] }> = ({
+  discreta = false,
   words,
   top: topPadrao = STAGE_HEIGHT - 62,
   oculta = [],
@@ -49,6 +50,13 @@ export const Captions: React.FC<{ words: Word[]; top?: number; oculta?: [number,
   if (idx < 0 || oculta.some(([a, b]) => t >= a && t < b)) return null;
   const chunk = chunks[idx];
   const top = alturas.find((a) => t >= a.from && t < a.to)?.top ?? topPadrao;
+  if (discreta) {
+    return (
+      <div style={{ position: "absolute", top, left: 60, right: 60, textAlign: "center", fontFamily: font.body, fontWeight: 700, fontSize: 54, lineHeight: 1.2, color: "#fff", textShadow: "0 2px 6px rgba(0,0,0,.75), 0 0 18px rgba(0,0,0,.35)" }}>
+        {chunk.words.map((w) => clean(w.word)).join(" ")}
+      </div>
+    );
+  }
   const pop = spring({ frame: Math.round((t - chunk.start) * fps), fps, config: { damping: 12, mass: 0.5 } });
 
   return (

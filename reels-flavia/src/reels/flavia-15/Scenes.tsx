@@ -61,19 +61,14 @@ export const Flavia15Scenes: React.FC = () => (
       </Topo>
     </Scene>
 
-    <C from={24.15} to={30.15} amarela="Fator de risco ≠ sentença" branca="nem quem não bebe tá livre" />
 
-    <Scene from={30.2} to={36.4} bare>
-      <Topo from={30.2} to={36.4} y={370} gap={14}>
+    <Scene from={30.2} to={39.0} bare>
+      <Topo from={30.2} to={39.0} y={370} gap={14}>
         <Dado at={30.5} num="+7%" texto="de risco de câncer de mama com 1 dose por dia" />
         <Dado at={31.6} num="+32%" texto="com 3 a 4 doses por dia" />
         <Dado at={32.7} num="Grupo 1" texto="de cancerígenos da IARC, o mesmo do cigarro" />
       </Topo>
     </Scene>
 
-    <C from={36.4} to={41.5} amarela="Eu amo um vinhozinho 🍷" branca="e mesmo assim vou falar dos riscos" />
-    <C from={43.55} to={53.9} amarela="Informação não é crítica" branca="às suas escolhas" />
-    <C from={54.2} to={61.0} amarela="Meu papel como médica é informar 🩺" branca="a escolha é sua" />
-    <C from={61.85} to={70.8} amarela="Menos polêmica," branca="mais leveza e bom senso 🤍" />
   </>
 );

@@ -31,6 +31,8 @@ export type ReelDef = {
   legendaAltura?: { from: number; to: number; top: number }[];
   /** Trechos (segundos da fala) em que a legenda some, ex.: enquanto uma foto do produto ocupa a tela. */
   legendaOculta?: [number, number][];
+  /** Legenda limpa: texto branco com sombra, sem caixinhas e sem a palavra acesa em amarelo. */
+  legendaDiscreta?: boolean;
   /** Sem a legenda palavra por palavra (ex.: versão para pôr música no Instagram). */
   semLegenda?: boolean;
   /** Sem o áudio da gravação (a música entra no Instagram). */
