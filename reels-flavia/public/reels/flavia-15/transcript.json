@@ -1,0 +1,1321 @@
+{
+ "duration": 70.776,
+ "language": "pt",
+ "words": [
+  {
+   "word": "Gente,",
+   "start": 0,
+   "end": 0.246
+  },
+  {
+   "word": "eu",
+   "start": 0.326,
+   "end": 0.386
+  },
+  {
+   "word": "vou",
+   "start": 0.386,
+   "end": 0.446
+  },
+  {
+   "word": "falar",
+   "start": 0.446,
+   "end": 0.606
+  },
+  {
+   "word": "uma",
+   "start": 0.606,
+   "end": 0.706
+  },
+  {
+   "word": "coisa",
+   "start": 0.706,
+   "end": 0.906
+  },
+  {
+   "word": "pra",
+   "start": 0.906,
+   "end": 1.026
+  },
+  {
+   "word": "vocês,",
+   "start": 1.026,
+   "end": 1.306
+  },
+  {
+   "word": "eu",
+   "start": 1.386,
+   "end": 1.486
+  },
+  {
+   "word": "tô",
+   "start": 1.486,
+   "end": 1.566
+  },
+  {
+   "word": "chocada,",
+   "start": 1.566,
+   "end": 2.086
+  },
+  {
+   "word": "tá?",
+   "start": 2.166,
+   "end": 2.266
+  },
+  {
+   "word": "Ontem",
+   "start": 2.346,
+   "end": 2.526
+  },
+  {
+   "word": "eu",
+   "start": 2.526,
+   "end": 2.626
+  },
+  {
+   "word": "fiz",
+   "start": 2.626,
+   "end": 2.766
+  },
+  {
+   "word": "um",
+   "start": 2.766,
+   "end": 2.906
+  },
+  {
+   "word": "post",
+   "start": 2.906,
+   "end": 3.126
+  },
+  {
+   "word": "falando",
+   "start": 3.126,
+   "end": 3.386
+  },
+  {
+   "word": "sobre",
+   "start": 3.386,
+   "end": 3.606
+  },
+  {
+   "word": "o",
+   "start": 3.606,
+   "end": 3.706
+  },
+  {
+   "word": "consumo",
+   "start": 3.706,
+   "end": 3.986
+  },
+  {
+   "word": "de",
+   "start": 3.986,
+   "end": 4.166
+  },
+  {
+   "word": "álcool",
+   "start": 4.166,
+   "end": 4.426
+  },
+  {
+   "word": "e",
+   "start": 4.426,
+   "end": 4.586
+  },
+  {
+   "word": "o",
+   "start": 4.586,
+   "end": 4.646
+  },
+  {
+   "word": "aumento",
+   "start": 4.646,
+   "end": 4.926
+  },
+  {
+   "word": "do",
+   "start": 4.926,
+   "end": 5.106
+  },
+  {
+   "word": "risco",
+   "start": 5.106,
+   "end": 5.426
+  },
+  {
+   "word": "de",
+   "start": 5.426,
+   "end": 5.566
+  },
+  {
+   "word": "câncer",
+   "start": 5.566,
+   "end": 5.906
+  },
+  {
+   "word": "de",
+   "start": 5.906,
+   "end": 6.066
+  },
+  {
+   "word": "mama.",
+   "start": 6.066,
+   "end": 6.287
+  },
+  {
+   "word": "E",
+   "start": 6.305,
+   "end": 6.405
+  },
+  {
+   "word": "daí",
+   "start": 6.405,
+   "end": 6.605
+  },
+  {
+   "word": "vieram",
+   "start": 6.605,
+   "end": 6.985
+  },
+  {
+   "word": "vários",
+   "start": 6.985,
+   "end": 7.305
+  },
+  {
+   "word": "comentários,",
+   "start": 7.305,
+   "end": 7.745
+  },
+  {
+   "word": "inclusive",
+   "start": 7.885,
+   "end": 8.165
+  },
+  {
+   "word": "eu",
+   "start": 8.165,
+   "end": 8.345
+  },
+  {
+   "word": "até",
+   "start": 8.345,
+   "end": 8.485
+  },
+  {
+   "word": "excluí.",
+   "start": 8.485,
+   "end": 8.925
+  },
+  {
+   "word": "Ah,",
+   "start": 9.004,
+   "end": 9.204
+  },
+  {
+   "word": "minha",
+   "start": 9.224,
+   "end": 9.404
+  },
+  {
+   "word": "mãe",
+   "start": 9.404,
+   "end": 9.604
+  },
+  {
+   "word": "teve",
+   "start": 9.604,
+   "end": 9.804
+  },
+  {
+   "word": "câncer",
+   "start": 9.804,
+   "end": 10.084
+  },
+  {
+   "word": "de",
+   "start": 10.084,
+   "end": 10.204
+  },
+  {
+   "word": "mama",
+   "start": 10.204,
+   "end": 10.344
+  },
+  {
+   "word": "e",
+   "start": 10.344,
+   "end": 10.464
+  },
+  {
+   "word": "nunca",
+   "start": 10.464,
+   "end": 10.604
+  },
+  {
+   "word": "bebeu,",
+   "start": 10.604,
+   "end": 11.024
+  },
+  {
+   "word": "a",
+   "start": 11.044,
+   "end": 11.124
+  },
+  {
+   "word": "vida",
+   "start": 11.124,
+   "end": 11.264
+  },
+  {
+   "word": "é",
+   "start": 11.264,
+   "end": 11.384
+  },
+  {
+   "word": "muito",
+   "start": 11.384,
+   "end": 11.564
+  },
+  {
+   "word": "curta,",
+   "start": 11.564,
+   "end": 12.084
+  },
+  {
+   "word": "você",
+   "start": 12.124,
+   "end": 12.304
+  },
+  {
+   "word": "tá",
+   "start": 12.304,
+   "end": 12.424
+  },
+  {
+   "word": "querendo",
+   "start": 12.424,
+   "end": 12.764
+  },
+  {
+   "word": "gerar",
+   "start": 12.764,
+   "end": 13.064
+  },
+  {
+   "word": "engajamento.",
+   "start": 13.064,
+   "end": 13.804
+  },
+  {
+   "word": "E",
+   "start": 13.943,
+   "end": 14.055
+  },
+  {
+   "word": "uma",
+   "start": 14.055,
+   "end": 14.215
+  },
+  {
+   "word": "coisa",
+   "start": 14.215,
+   "end": 14.495
+  },
+  {
+   "word": "que",
+   "start": 14.495,
+   "end": 14.655
+  },
+  {
+   "word": "tem",
+   "start": 14.655,
+   "end": 14.755
+  },
+  {
+   "word": "me",
+   "start": 14.755,
+   "end": 14.835
+  },
+  {
+   "word": "chamado",
+   "start": 14.835,
+   "end": 15.115
+  },
+  {
+   "word": "muito",
+   "start": 15.115,
+   "end": 15.595
+  },
+  {
+   "word": "atenção",
+   "start": 15.595,
+   "end": 15.975
+  },
+  {
+   "word": "ultimamente",
+   "start": 15.975,
+   "end": 16.495
+  },
+  {
+   "word": "é",
+   "start": 16.495,
+   "end": 16.615
+  },
+  {
+   "word": "a",
+   "start": 16.615,
+   "end": 16.715
+  },
+  {
+   "word": "dificuldade",
+   "start": 16.715,
+   "end": 17.135
+  },
+  {
+   "word": "que",
+   "start": 17.135,
+   "end": 17.275
+  },
+  {
+   "word": "as",
+   "start": 17.275,
+   "end": 17.375
+  },
+  {
+   "word": "pessoas",
+   "start": 17.375,
+   "end": 17.675
+  },
+  {
+   "word": "têm",
+   "start": 17.675,
+   "end": 18.075
+  },
+  {
+   "word": "de",
+   "start": 18.075,
+   "end": 18.315
+  },
+  {
+   "word": "interpretar",
+   "start": 18.315,
+   "end": 19.195
+  },
+  {
+   "word": "uma",
+   "start": 19.195,
+   "end": 19.415
+  },
+  {
+   "word": "informação.",
+   "start": 19.415,
+   "end": 19.935
+  },
+  {
+   "word": "Parece",
+   "start": 20.023,
+   "end": 20.276
+  },
+  {
+   "word": "que",
+   "start": 20.276,
+   "end": 20.436
+  },
+  {
+   "word": "tudo",
+   "start": 20.436,
+   "end": 20.616
+  },
+  {
+   "word": "é",
+   "start": 20.616,
+   "end": 20.756
+  },
+  {
+   "word": "levado",
+   "start": 20.756,
+   "end": 21.056
+  },
+  {
+   "word": "a",
+   "start": 21.056,
+   "end": 21.156
+  },
+  {
+   "word": "ferro",
+   "start": 21.156,
+   "end": 21.396
+  },
+  {
+   "word": "e",
+   "start": 21.396,
+   "end": 21.496
+  },
+  {
+   "word": "fogo",
+   "start": 21.496,
+   "end": 21.816
+  },
+  {
+   "word": "e",
+   "start": 21.816,
+   "end": 21.956
+  },
+  {
+   "word": "tudo",
+   "start": 21.956,
+   "end": 22.136
+  },
+  {
+   "word": "é",
+   "start": 22.136,
+   "end": 22.296
+  },
+  {
+   "word": "levado",
+   "start": 22.296,
+   "end": 22.536
+  },
+  {
+   "word": "pro",
+   "start": 22.536,
+   "end": 22.656
+  },
+  {
+   "word": "lado",
+   "start": 22.656,
+   "end": 22.816
+  },
+  {
+   "word": "pessoal.",
+   "start": 22.816,
+   "end": 23.196
+  },
+  {
+   "word": "Em",
+   "start": 23.35,
+   "end": 23.482
+  },
+  {
+   "word": "nenhum",
+   "start": 23.482,
+   "end": 23.702
+  },
+  {
+   "word": "momento",
+   "start": 23.702,
+   "end": 24.022
+  },
+  {
+   "word": "eu",
+   "start": 24.022,
+   "end": 24.182
+  },
+  {
+   "word": "disse",
+   "start": 24.182,
+   "end": 24.362
+  },
+  {
+   "word": "que",
+   "start": 24.362,
+   "end": 24.502
+  },
+  {
+   "word": "toda",
+   "start": 24.502,
+   "end": 24.702
+  },
+  {
+   "word": "mulher",
+   "start": 24.702,
+   "end": 25.022
+  },
+  {
+   "word": "que",
+   "start": 25.022,
+   "end": 25.262
+  },
+  {
+   "word": "bebe",
+   "start": 25.262,
+   "end": 25.702
+  },
+  {
+   "word": "vai",
+   "start": 25.702,
+   "end": 25.962
+  },
+  {
+   "word": "ter",
+   "start": 25.962,
+   "end": 26.122
+  },
+  {
+   "word": "câncer",
+   "start": 26.122,
+   "end": 26.442
+  },
+  {
+   "word": "de",
+   "start": 26.442,
+   "end": 26.582
+  },
+  {
+   "word": "mama.",
+   "start": 26.582,
+   "end": 26.782
+  },
+  {
+   "word": "Muito",
+   "start": 26.782,
+   "end": 26.997
+  },
+  {
+   "word": "menos",
+   "start": 26.997,
+   "end": 27.297
+  },
+  {
+   "word": "que",
+   "start": 27.297,
+   "end": 27.797
+  },
+  {
+   "word": "quem",
+   "start": 27.797,
+   "end": 28.017
+  },
+  {
+   "word": "não",
+   "start": 28.017,
+   "end": 28.237
+  },
+  {
+   "word": "bebe",
+   "start": 28.237,
+   "end": 28.677
+  },
+  {
+   "word": "tá",
+   "start": 28.677,
+   "end": 28.857
+  },
+  {
+   "word": "livre",
+   "start": 28.857,
+   "end": 29.117
+  },
+  {
+   "word": "da",
+   "start": 29.117,
+   "end": 29.257
+  },
+  {
+   "word": "doença.",
+   "start": 29.257,
+   "end": 29.637
+  },
+  {
+   "word": "Eu",
+   "start": 29.717,
+   "end": 29.817
+  },
+  {
+   "word": "trouxe",
+   "start": 29.817,
+   "end": 30.037
+  },
+  {
+   "word": "um",
+   "start": 30.037,
+   "end": 30.197
+  },
+  {
+   "word": "dado",
+   "start": 30.197,
+   "end": 30.517
+  },
+  {
+   "word": "científico",
+   "start": 30.517,
+   "end": 31.297
+  },
+  {
+   "word": "sobre",
+   "start": 31.297,
+   "end": 31.497
+  },
+  {
+   "word": "o",
+   "start": 31.497,
+   "end": 31.577
+  },
+  {
+   "word": "fator",
+   "start": 31.577,
+   "end": 31.897
+  },
+  {
+   "word": "de",
+   "start": 31.897,
+   "end": 32.237
+  },
+  {
+   "word": "risco,",
+   "start": 32.237,
+   "end": 32.637
+  },
+  {
+   "word": "que",
+   "start": 32.737,
+   "end": 32.837
+  },
+  {
+   "word": "é",
+   "start": 32.837,
+   "end": 32.897
+  },
+  {
+   "word": "o",
+   "start": 32.897,
+   "end": 32.957
+  },
+  {
+   "word": "fato.",
+   "start": 32.957,
+   "end": 33.267
+  },
+  {
+   "word": "E",
+   "start": 33.268,
+   "end": 33.389
+  },
+  {
+   "word": "vocês",
+   "start": 33.389,
+   "end": 33.629
+  },
+  {
+   "word": "que",
+   "start": 33.629,
+   "end": 33.769
+  },
+  {
+   "word": "me",
+   "start": 33.769,
+   "end": 33.869
+  },
+  {
+   "word": "acompanham",
+   "start": 33.869,
+   "end": 34.269
+  },
+  {
+   "word": "aqui",
+   "start": 34.269,
+   "end": 34.509
+  },
+  {
+   "word": "sabem",
+   "start": 34.509,
+   "end": 34.829
+  },
+  {
+   "word": "que",
+   "start": 34.829,
+   "end": 35.009
+  },
+  {
+   "word": "eu",
+   "start": 35.009,
+   "end": 35.089
+  },
+  {
+   "word": "mesmo",
+   "start": 35.089,
+   "end": 35.369
+  },
+  {
+   "word": "amo",
+   "start": 35.369,
+   "end": 35.569
+  },
+  {
+   "word": "tomar",
+   "start": 35.569,
+   "end": 35.809
+  },
+  {
+   "word": "um",
+   "start": 35.809,
+   "end": 35.929
+  },
+  {
+   "word": "vinhozinho,",
+   "start": 35.929,
+   "end": 36.309
+  },
+  {
+   "word": "uma",
+   "start": 36.369,
+   "end": 36.449
+  },
+  {
+   "word": "cervejinha",
+   "start": 36.449,
+   "end": 36.889
+  },
+  {
+   "word": "de",
+   "start": 36.889,
+   "end": 36.989
+  },
+  {
+   "word": "vez",
+   "start": 36.989,
+   "end": 37.169
+  },
+  {
+   "word": "em",
+   "start": 37.169,
+   "end": 37.269
+  },
+  {
+   "word": "quando,",
+   "start": 37.269,
+   "end": 37.549
+  },
+  {
+   "word": "mas",
+   "start": 37.652,
+   "end": 37.852
+  },
+  {
+   "word": "nem",
+   "start": 37.852,
+   "end": 38.012
+  },
+  {
+   "word": "por",
+   "start": 38.012,
+   "end": 38.232
+  },
+  {
+   "word": "isso",
+   "start": 38.232,
+   "end": 38.412
+  },
+  {
+   "word": "eu",
+   "start": 38.412,
+   "end": 38.492
+  },
+  {
+   "word": "vou",
+   "start": 38.492,
+   "end": 38.632
+  },
+  {
+   "word": "deixar",
+   "start": 38.632,
+   "end": 38.872
+  },
+  {
+   "word": "de",
+   "start": 38.872,
+   "end": 38.992
+  },
+  {
+   "word": "falar",
+   "start": 38.992,
+   "end": 39.192
+  },
+  {
+   "word": "sobre",
+   "start": 39.192,
+   "end": 39.452
+  },
+  {
+   "word": "os",
+   "start": 39.452,
+   "end": 39.612
+  },
+  {
+   "word": "riscos",
+   "start": 39.612,
+   "end": 40.072
+  },
+  {
+   "word": "de",
+   "start": 40.072,
+   "end": 40.317
+  },
+  {
+   "word": "consumo",
+   "start": 40.317,
+   "end": 40.937
+  },
+  {
+   "word": "de",
+   "start": 40.937,
+   "end": 41.177
+  },
+  {
+   "word": "álcool.",
+   "start": 41.177,
+   "end": 41.416
+  },
+  {
+   "word": "A",
+   "start": 41.417,
+   "end": 41.574
+  },
+  {
+   "word": "gente",
+   "start": 41.574,
+   "end": 41.694
+  },
+  {
+   "word": "precisa",
+   "start": 41.694,
+   "end": 42.174
+  },
+  {
+   "word": "reaprender",
+   "start": 42.174,
+   "end": 42.954
+  },
+  {
+   "word": "a",
+   "start": 42.954,
+   "end": 43.114
+  },
+  {
+   "word": "receber",
+   "start": 43.114,
+   "end": 43.414
+  },
+  {
+   "word": "uma",
+   "start": 43.414,
+   "end": 43.614
+  },
+  {
+   "word": "informação",
+   "start": 43.614,
+   "end": 44.094
+  },
+  {
+   "word": "sem",
+   "start": 44.094,
+   "end": 44.552
+  },
+  {
+   "word": "necessariamente",
+   "start": 44.552,
+   "end": 45.252
+  },
+  {
+   "word": "enxergá",
+   "start": 45.252,
+   "end": 45.912
+  },
+  {
+   "word": "-la",
+   "start": 45.912,
+   "end": 46.032
+  },
+  {
+   "word": "como",
+   "start": 46.032,
+   "end": 46.272
+  },
+  {
+   "word": "uma",
+   "start": 46.272,
+   "end": 46.472
+  },
+  {
+   "word": "crítica",
+   "start": 46.472,
+   "end": 46.912
+  },
+  {
+   "word": "às",
+   "start": 46.912,
+   "end": 47.032
+  },
+  {
+   "word": "nossas",
+   "start": 47.032,
+   "end": 47.292
+  },
+  {
+   "word": "próprias",
+   "start": 47.292,
+   "end": 47.732
+  },
+  {
+   "word": "escolhas.",
+   "start": 47.732,
+   "end": 48.176
+  },
+  {
+   "word": "A",
+   "start": 48.177,
+   "end": 48.33
+  },
+  {
+   "word": "gente",
+   "start": 48.33,
+   "end": 48.45
+  },
+  {
+   "word": "pode",
+   "start": 48.45,
+   "end": 48.67
+  },
+  {
+   "word": "receber",
+   "start": 48.67,
+   "end": 48.97
+  },
+  {
+   "word": "uma",
+   "start": 48.97,
+   "end": 49.13
+  },
+  {
+   "word": "informação",
+   "start": 49.13,
+   "end": 49.55
+  },
+  {
+   "word": "que",
+   "start": 49.55,
+   "end": 49.81
+  },
+  {
+   "word": "contraria",
+   "start": 49.81,
+   "end": 50.29
+  },
+  {
+   "word": "os",
+   "start": 50.29,
+   "end": 50.43
+  },
+  {
+   "word": "nossos",
+   "start": 50.43,
+   "end": 50.67
+  },
+  {
+   "word": "hábitos",
+   "start": 50.67,
+   "end": 51.15
+  },
+  {
+   "word": "sem",
+   "start": 51.15,
+   "end": 51.41
+  },
+  {
+   "word": "precisar",
+   "start": 51.41,
+   "end": 51.95
+  },
+  {
+   "word": "desqualificar",
+   "start": 51.95,
+   "end": 53.01
+  },
+  {
+   "word": "essa",
+   "start": 53.01,
+   "end": 53.409
+  },
+  {
+   "word": "informação.",
+   "start": 53.409,
+   "end": 53.909
+  },
+  {
+   "word": "E",
+   "start": 53.909,
+   "end": 54.116
+  },
+  {
+   "word": "o",
+   "start": 54.116,
+   "end": 54.236
+  },
+  {
+   "word": "meu",
+   "start": 54.236,
+   "end": 54.376
+  },
+  {
+   "word": "papel",
+   "start": 54.376,
+   "end": 54.716
+  },
+  {
+   "word": "aqui",
+   "start": 54.716,
+   "end": 54.896
+  },
+  {
+   "word": "como",
+   "start": 54.896,
+   "end": 55.116
+  },
+  {
+   "word": "médica",
+   "start": 55.116,
+   "end": 55.476
+  },
+  {
+   "word": "é",
+   "start": 55.476,
+   "end": 55.576
+  },
+  {
+   "word": "informar.",
+   "start": 55.576,
+   "end": 56.176
+  },
+  {
+   "word": "O",
+   "start": 56.198,
+   "end": 56.313
+  },
+  {
+   "word": "que",
+   "start": 56.313,
+   "end": 56.413
+  },
+  {
+   "word": "cada",
+   "start": 56.413,
+   "end": 56.693
+  },
+  {
+   "word": "um",
+   "start": 56.693,
+   "end": 56.833
+  },
+  {
+   "word": "vai",
+   "start": 56.833,
+   "end": 56.933
+  },
+  {
+   "word": "fazer",
+   "start": 56.933,
+   "end": 57.173
+  },
+  {
+   "word": "com",
+   "start": 57.173,
+   "end": 57.313
+  },
+  {
+   "word": "essa",
+   "start": 57.313,
+   "end": 57.453
+  },
+  {
+   "word": "informação",
+   "start": 57.453,
+   "end": 57.933
+  },
+  {
+   "word": "é",
+   "start": 57.933,
+   "end": 58.233
+  },
+  {
+   "word": "uma",
+   "start": 58.233,
+   "end": 58.373
+  },
+  {
+   "word": "escolha",
+   "start": 58.373,
+   "end": 58.713
+  },
+  {
+   "word": "totalmente",
+   "start": 58.713,
+   "end": 59.153
+  },
+  {
+   "word": "individual.",
+   "start": 59.153,
+   "end": 59.993
+  },
+  {
+   "word": "Eu",
+   "start": 60.333,
+   "end": 60.713
+  },
+  {
+   "word": "acho",
+   "start": 60.713,
+   "end": 60.953
+  },
+  {
+   "word": "que",
+   "start": 60.953,
+   "end": 61.073
+  },
+  {
+   "word": "o",
+   "start": 61.073,
+   "end": 61.133
+  },
+  {
+   "word": "que",
+   "start": 61.133,
+   "end": 61.213
+  },
+  {
+   "word": "tá",
+   "start": 61.213,
+   "end": 61.313
+  },
+  {
+   "word": "faltando",
+   "start": 61.313,
+   "end": 61.693
+  },
+  {
+   "word": "é",
+   "start": 61.693,
+   "end": 61.793
+  },
+  {
+   "word": "um",
+   "start": 61.793,
+   "end": 61.873
+  },
+  {
+   "word": "pouquinho",
+   "start": 61.873,
+   "end": 62.133
+  },
+  {
+   "word": "mais",
+   "start": 62.133,
+   "end": 62.453
+  },
+  {
+   "word": "de",
+   "start": 62.453,
+   "end": 62.753
+  },
+  {
+   "word": "leveza",
+   "start": 62.753,
+   "end": 63.553
+  },
+  {
+   "word": "e",
+   "start": 63.553,
+   "end": 63.728
+  },
+  {
+   "word": "de",
+   "start": 63.728,
+   "end": 63.868
+  },
+  {
+   "word": "bom",
+   "start": 63.868,
+   "end": 64.148
+  },
+  {
+   "word": "senso",
+   "start": 64.148,
+   "end": 64.608
+  },
+  {
+   "word": "e",
+   "start": 64.608,
+   "end": 64.788
+  },
+  {
+   "word": "da",
+   "start": 64.788,
+   "end": 64.908
+  },
+  {
+   "word": "capacidade",
+   "start": 64.908,
+   "end": 65.488
+  },
+  {
+   "word": "de",
+   "start": 65.488,
+   "end": 65.668
+  },
+  {
+   "word": "conversar",
+   "start": 65.668,
+   "end": 66.228
+  },
+  {
+   "word": "sobre",
+   "start": 66.228,
+   "end": 66.468
+  },
+  {
+   "word": "determinados",
+   "start": 66.468,
+   "end": 67.108
+  },
+  {
+   "word": "assuntos",
+   "start": 67.108,
+   "end": 67.628
+  },
+  {
+   "word": "sem",
+   "start": 67.628,
+   "end": 67.934
+  },
+  {
+   "word": "transformar",
+   "start": 67.934,
+   "end": 68.534
+  },
+  {
+   "word": "tudo",
+   "start": 68.534,
+   "end": 68.754
+  },
+  {
+   "word": "numa",
+   "start": 68.754,
+   "end": 68.974
+  },
+  {
+   "word": "grande",
+   "start": 68.974,
+   "end": 69.374
+  },
+  {
+   "word": "polêmica.",
+   "start": 69.374,
+   "end": 69.871
+  },
+  {
+   "word": "Beijos!",
+   "start": 69.987,
+   "end": 70.467
+  }
+ ]
+}
